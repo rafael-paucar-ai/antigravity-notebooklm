@@ -1,0 +1,563 @@
+Chapter 1: Introducción: NotebookLM + Antigravity
+0:000 secondsNotebook LM es sin duda alguna, la herramienta de investigación gratuita más poderosa que Google ha creado hasta ahora. Pero si solo estás subiendo PDFs
+0:077 secondsy haciendo simples preguntas, estás usando apenas un 5% de todo su potencial. La forma en como la mayoría de las personas usan Notebook LM es
+0:1515 secondsbastante simple. Abre un cuaderno, escribe un prompt y empieza a conversar con sus fuentes. Pero, ¿y si te dijeráis con tan solo unos cuantos minutos de
+0:2424 secondssetup? Puedes construir un sistema que lanza una investigación profunda en automático y [música] luego genera entregables personalizados como infografías, presentaciones, mapas
+0:3333 secondsmentales, entre otros. Y lo mejor, todo [música] esto sin consumirte absolutamente ningún token de Google en Tinabit. Y eso que esto que te estoy
+0:4040 secondscontando es solo el comienzo, [música] porque ese mismo sistema también podrá convertir tus investigaciones en activos de mayor valor, como landing pages,
+0:4747 secondsaplicaciones web y [música] hasta en videojuegos. Y una vez más, todo esto totalmente gratis. Además de no tener que hacer absolutamente nada de forma
+0:5555 secondsmanual, [música] solo conversar con Google activito. Ahora, si esto suena demasiado bueno para ser verdad, normalmente [música] tendrías razón, pero este es exactamente el sistema que
+1:031 minute, 3 secondsestoy usando ahora mismo y es de hecho precisamente lo que aprenderás y dominarás en este video. Así que en el vídeo de hoy te voy a mostrar cómo
+1:111 minute, 11 secondscombinar el poder de Notebook LM y Google Anti Gravity [música] para reemplazar un stack de investigación, desarrollo y creatividad que de otra
+1:181 minute, 18 secondsforma te costaría cientos de dólares al mes. Por cierto, si no me conoces, soy Rafael y durante los últimos meses he participado en decenas de proyectos de inteligencia artificial y automatizaciones y por ello siento que
+1:271 minute, 27 secondspuedo compartir lo que aprendo a diario en este canal para no solo apoyar a aquellas personas que están iniciando [música] en este mundo, sino también para seguir creciendo juntos y avanzar más rápido. En este canal estaré
+1:351 minute, 35 secondscompartiendo todo lo que a mí me funciona para que puedas impulsar tus proyectos de la mejor forma posible y sin complicaciones, especialmente si eres alguien que nunca ha programado antes o también pues que está muy
+1:441 minute, 44 secondsabrumado con todas las herramientas y tecnologías que salen a diario. Así que déjame decirte que si eres nuevo en este canal estoy seguro que sí está sale en el lugar indicado. Hoy aprenderemos a usar Notebook LM a un nivel bastante
+1:521 minute, 52 secondsavanzado. Pero antes de comenzar tenemos que entender qué es Notebook LM. En simples palabras, Notebook LM es una de
+Chapter 2: ¿Qué es NotebookLM?
+2:002 minuteslas herramientas de investigación potenciadas con inteligencia artificial más importantes del momento. ¿Cómo funciona entonces Notebook LM? Notebook
+2:072 minutes, 7 secondsLM básicamente nutre su conocimiento a partir de las fuentes que nosotros podamos entregarle. Por ejemplo, ya sean fuentes de algún tipo de documento en
+2:152 minutes, 15 secondsformato Word, Excel, PDF, cualquier otro. y también de distintas direcciones web de internet. Básicamente estas
+2:232 minutes, 23 secondsfuentes le proveen el conocimiento entero a nuestra herramienta de investigación, la cual es Notebook LM.
+2:292 minutes, 29 seconds¿Y por qué es una herramienta muy poderosa a día de hoy? Y es que claro, hay una gran problemática que existe hoy en día con todos los modelos de lenguaje, ya sea Cloud, Chat GPT,
+2:382 minutes, 38 secondsGemini. De hecho, cada uno de estos modelos tiene un set de datos con el cual ha sido entrenado y además hoy en día pues también ya que son modelos
+2:462 minutes, 46 secondsmucho más sofisticados tienen acceso a la web en tiempo real. Entonces, a diferencia de estos modelos de lenguaje, Notebook LM nutre su conocimiento
+2:552 minutes, 55 secondsúnicamente a partir de las fuentes que tú le compartas. ¿Qué obtenemos con esto? En primer lugar, cero alucinaciones. ¿Por qué? Porque
+3:033 minutes, 3 secondsdirectamente Notebook LM solo conoce tus fuentes y no conoce, por ejemplo, alguna otra fuente que pueda encontrar en la web y que claramente tú no la hayas
+3:113 minutes, 11 secondsentregado. Esto evidentemente para un contexto de investigación en donde la precisión y el contexto es algo más que indispensable. Ahora, para tener un símil con alguna tecnología que hayamos
+3:193 minutes, 19 secondsmanejado antes, Nodeuken básicamente vendría a replicar el funcionamiento de un sistema RAG, un sistema que nutre su conocimiento a partir de las fuentes que
+3:283 minutes, 28 secondsnosotros le entreguemos, únicamente documentos, y que directamente nos va a generar respuestas a partir de estos documentos, ¿vale? En este caso, las respuestas vendrían a ser las respuestas
+3:363 minutes, 36 secondsgeneradas por el asistente de investigación de Notebook LM, el cual va a extraer dichas respuestas directamente de las fuentes e incluso las va a citar
+3:453 minutes, 45 secondspor nosotros. Este es un nivel bastante funcional que se replica hoy en día muchas veces porque es como la mayoría de personas los usa, que es a un nivel
+3:543 minutes, 54 secondsde conversaciones en donde yo únicamente cargo mis fuentes y puedo comenzar a conversar con dichas fuentes. Ahora, lo que aprenderemos en este video va a ir
+4:024 minutes, 2 secondsun paso más allá de eso y es que no únicamente vamos a conversar con nuestras fuentes, sino que también uno, en primer lugar vamos a generar
+4:104 minutes, 10 secondsentregables interactivos y dos, vamos a crear activos de mayor valor. Cuando hablo de activos de mayor valor, me refiero nada más y nada menos que a
+4:174 minutes, 17 secondsaplicaciones web. Y sí, precisamente nosotros hoy en día podemos usar Notebook Elen precisamente para ambos fines, los cuales les acabo de comentar ahora mismo, que es para crear entregables o documentos interactivos,
+4:264 minutes, 26 secondspor ejemplo, llámese presentaciones, también quises, mapas mentales, audio podcasts, infografías y muchos más que vamos a aprender a lo largo de los casos
+4:344 minutes, 34 secondsde uso que hemos preparado para este proyecto y que de hecho son bastante útiles si es que nos dedicamos a hacer distintas investigaciones, ya sea para la universidad, para el trabajo,
+4:424 minutes, 42 secondstitulación, etcétera, ¿no? Pero ojo que no únicamente para esos casos de uso.
+4:454 minutes, 45 seconds¿Por qué? porque también podemos realizar distintas investigaciones para elaborar un documento de requisitos de un software. Y eso es precisamente lo
+4:524 minutes, 52 secondsque vamos a aprender a hacer también en este caso de uso, lo cual nos lleva, evidentemente, a presentar el nivel más avanzado de cómo podríamos usar en este
+5:005 minutescaso Notebook LM, para el cual vamos a tener que integrar en primer lugar Google Antiravity, porque es quien se ocupará de hacer el desarrollo de código
+5:085 minutes, 8 secondsa partir del conocimiento que pueda recuperar de las fuentes consultadas y recabadas por Notebook LM. Okay, en este caso vamos a poder diseñar y desarrollar
+5:165 minutes, 16 secondsdistintas aplicaciones web, también landing pages e incluso en un caso de uso videojuegos. Vamos a aprender cómo.
+5:225 minutes, 22 secondsAsí que pasamos directamente a la interfaz de esta herramienta. Para ingresar a Notebook LM tenemos que tipear en nuestro buscador de preferencia simplemente Notebook LM y
+5:305 minutes, 30 secondsnos dirigimos a la primera coincidencia, le damos click y por primera vez tendremos que registrarnos con nuestra cuenta de Google y después comenzar a usarla. En este caso me acabo de crear
+Chapter 3: Recorrido por la Interfaz de NotebookLM
+5:385 minutes, 38 secondsuna nueva cuenta en Notebook LM y podemos ver que todo nuestro dashboard está en blanco, no tenemos ningún proyecto nuevo o como se conocen dentro
+5:455 minutes, 45 secondsde Notebook LM, Notebooks o bien cuadernos, que es en donde precisamente vamos a desplegar cada una de estas investigaciones, vamos a colocar las
+5:535 minutes, 53 secondsfuentes también y podemos ir precisamente generando cada uno de estos entregables que les había comentado antes. Ahora, para hacerlo mucho más rápido en el sentido de saber
+6:006 minutesexactamente cuáles son los principales componentes y herramientas de notebook LM, vamos a consultar algún notebook. en
+6:076 minutes, 7 secondseste caso destacado, ¿okay?, que son notebooks que evidentemente podemos usar de la comunidad. En este caso, por ejemplo, vamos a a darle clic a esta
+6:156 minutes, 15 secondsprimera en donde nos indica que el título, y esto es algo muy importante, siempre dentro de cada cuaderno tenemos aquí el título del proyecto, básicamente
+6:226 minutes, 22 secondsde la investigación. Ahora, si nos damos cuenta, tenemos también una primera sección, la cual es la de fuentes o sources, si está en inglés. Es precisamente en esta sección en donde
+6:306 minutes, 30 secondsvamos a poder cargar cada una de las fuentes que tengamos. Ojo, no solamente tenemos que cargar fuentes de manera manual, como por ejemplo los documentos que les venía comentando, algún PDF,
+6:386 minutes, 38 secondsalgún Excel, algún doc, ¿no? También podemos hacer desplegar un research, ¿vale? Eso también vamos a aprender a hacerlo en unos momentos y que
+6:466 minutes, 46 secondsexactamente Notebook LM se ocupe de recopilar las fuentes por nosotros.
+6:496 minutes, 49 secondsAhora bien, no solamente tenemos la limitación de cargar documentos que tengamos en nuestro escritorio, sino que también podemos cargar distintas URLs o
+6:576 minutes, 57 secondsbien también texto plano, ¿vale? En la segunda columna tenemos aquí la opción de chat, que es precisamente en donde tenemos acceso a conversar con Notebook
+7:047 minutes, 4 secondsElM. Precisamente en este en esta box de conversación podemos enviarle un mensaje a Notebook Elem y comenzar a conversar
+7:117 minutes, 11 secondscon estas fuentes que acabamos de subir, ¿vale? De hecho, podemos seleccionar las fuentes que queremos usar o bien deseleccionarlas. Después, en la parte
+7:197 minutes, 19 secondsderecha, que es la tercera columna y última, podemos también tener la sección de estudio, que es precisamente la sección que les comentaba antes, en donde podemos generar estos entregables
+7:277 minutes, 27 secondsinteractivos. por ejemplo, distintos eh audio podcast o bien también mapas mentales, infografías, presentaciones,
+7:347 minutes, 34 secondscada uno de estos también vamos a aprender a hacerlos a continuación.
+7:377 minutes, 37 secondsEntonces, para crear nuestro primer notebook, nos dirigimos directamente al dashboard inicial y le damos clic a la opción de crear nuevo notebook o
+7:447 minutes, 44 secondsproyecto y directamente se nos va a abrir la siguiente sección. Esa sección se nos abre precisamente para poder agregar fuentes, ¿vale? Tenemos la
+7:527 minutes, 52 secondsopción en primer lugar de agregar fuentes manualmente. Podemos cargar documentos PDFs, WordP, Excel. Podemos
+7:597 minutes, 59 secondstambién colocar alguna URL o múltiples URLs. Podemos directamente conectarlo con Google Drive porque recordemos que Notebook ElM precisamente pertenece al ecosistema de herramientas de Google.
+8:098 minutes, 9 secondsEntonces, podríamos integrarlo directamente o también simplemente colocar texto plano. Esta es la primera opción que podemos usar. En este caso, precisamente lo que vamos a hacer a
+8:178 minutes, 17 secondscontinuación, pero antes también explicarles que podemos también cargar información de manera automática, en este caso precisamente desplegando estas opciones de fast research o deep
+8:268 minutes, 26 secondsresearch, en donde Notebook Elm va a consultar la web y va a recopilar fuentes relacionadas al tema que tú le hayas solicitado. Entonces, vamos a aprender haciendo. Entonces, en este
+8:348 minutes, 34 secondscaso vamos a comenzar subiendo una primera fuente, en este caso de manera manual. Entonces, nos tendremos que dirigir directamente a la opción de upload files. Le damos click. Y por
+8:438 minutes, 43 secondsejemplo, en este caso, tengo aquí un PDF que acabo de descargar. En este caso es acerca del tema de Sports Analytics y ciencia de datos. Le vamos a abrir.
+8:508 minutes, 50 secondsSimplemente cargamos este documento y como podemos ver aquí a continuación en la parte izquierda de fuentes comienza a cargarse este documento que es un formato PDF y directamente se selecciona
+8:598 minutes, 59 secondsde manera automática, ¿okay? Por defecto se autoselecciona. Nosotros podemos seleccionar esta fuente para comenzar a conversar con Notebook LM o bien también
+9:079 minutes, 7 secondspodríamos deseleccionarla. ¿Vale? Ahora bien, si en este caso quiero enviarle una conversación, una pregunta, directamente podría entonces activarla
+9:149 minutes, 14 secondsnuevamente y enviarle algún mensaje. Por ejemplo, voy a decirle lo siguiente.
+9:189 minutes, 18 secondsExtrae las conclusiones más importantes del artículo, que sean como máximo dos y le mandamos el prompt en este caso y
+9:269 minutes, 26 secondsvamos a esperar unos cuantos segundos a que Notebook LM consulte la fuente y nos genere la respuesta. Cabe resultar que evidentemente la única información a la
+9:339 minutes, 33 secondsque va a acceder noelem es a las fuentes y no hacer alguna búsqueda, ya sea en sus datos de entrenamiento como si fue su modelo de lenguaje, ni mucho menos
+9:429 minutes, 42 secondsconsultar la web, ¿vale? Y además considerar también que evidentemente cada respuesta nos la va citando a lo largo de lo que haya encontrado en el
+9:499 minutes, 49 secondsPDF. Ahora bien, de esa misma manera podemos también seguir subiendo más y más fuentes. En este caso podemos incluso subir una fuente de un distinto tipo. En este caso usando la opción de
+9:589 minutes, 58 secondswebsites. Y cuando digo fuentes que sean provenientes de alguna dirección URL, me refiero a que también podemos cargar no solo los artículos que encontramos en la
+10:0510 minutes, 5 secondsweb, sino que también, por ejemplo, del mismo YouTube y poder conversar con aquellas transcripciones de dichos videos, que es precisamente lo que queremos ahorita. Entonces, para ese
+10:1310 minutes, 13 secondstema en particular, que es el de Sports Analytics, podríamos incluso acá colocar el mismo tema. ¿Okay? lo buscamos directamente y podemos encontrar algún
+10:2110 minutes, 21 secondsvideo. En este caso, por ejemplo, podemos usar este. Y volvemos a añadir la fuente, en este caso, a la opción de websites, ¿vale? Aquí podemos pegar únicamente un URL o bien si queremos
+10:2910 minutes, 29 secondsañadir más, simplemente separarlos con un delimitador, el cual es una coma en este caso, ¿vale? Y podríamos ir pegando más y más. En este caso, como solamente uno, vamos a dejarlo como lo estamos
+10:3710 minutes, 37 secondshaciendo en el momento, insertar la fuente y ahora si podemos ver precisamente se agrega rápidamente la fuente y tenemos acceso a toda la
+10:4410 minutes, 44 secondstranscripción de dicho video. Entonces podemos ya comenzar a conversar con dicha fuente, ¿vale? Llegados a este punto, ya sabemos cómo cargar fuentes y también usarlas, conversar con ellas.
+10:5410 minutes, 54 secondsPero claro, nos está faltando, evidentemente, poder generar distintos entregables, en este caso los documentos interactivos de los cuales les estaba hablando. En este caso, la parte de la
+11:0311 minutes, 3 secondsderecha en donde apunta la sección de estudio, podemos ver que tenemos distintos tipos de documentos interactivos. Por ejemplo, nos damos cuenta que tenemos aquí el audio
+11:1111 minutes, 11 secondsoverview, que básicamente es exactamente la misma consulta resumen, pero hecha audio para que una persona pueda escucharla. Sidec, que son distintas presentaciones, video overview, que
+11:1911 minutes, 19 secondstambién nos puede generar un video en función de la información que tiene.
+11:2211 minutes, 22 secondsMindmap, que son mapas mentales para estudiar. reportes, flashcards, quizes, infografías, que es algo muy interesante porque directamente Notebook LM, ya que
+11:2911 minutes, 29 secondspertenece al ecosistema digital de Google Workspace, también tiene acceso a los modelos de generación de imágenes de Google, como por ejemplo Nanobanana,
+11:3711 minutes, 37 secondsnanobanana 2 y también poder generar distintas tablas de datos. Claramente esto evidentemente con el pasar de los días e Google va actualizándolo en cuanto a herramientas. Claramente vamos
+11:4611 minutes, 46 secondsa aprender a usarlos también de manera bastante rápida y bueno, básicamente podríamos generar cada uno de estos tipos de documentos interactivos. Por ejemplo, vamos a crear en este caso una
+11:5311 minutes, 53 secondsinfografía. ¿Qué pasa si queremos crear una infografía con estas dos fuentes?
+11:5611 minutes, 56 secondsDirectamente podríamos entonces darle clic a este botón de infographic y automáticamente podemos ver que se pasa a generar esta infografía. Esto puede
+12:0512 minutes, 5 secondstardar evidentemente unos segundos y de hecho también aprovechando que está cargando la generación de infografía, podemos generar algún mapa mental, por ejemplo. Así que le vamos a Mindmap y
+12:1312 minutes, 13 secondstambién se va generando en simultáneo en paralelo ambos entregables interactivos.
+12:1712 minutes, 17 secondsEsperamos unos segundos a que estén listos. Por ejemplo, ya terminó el primero, en este caso la el mapa mental.
+12:2212 minutes, 22 seconds¿Okay? Si nos damos cuenta, aquí tiene directamente acceso a las fuentes que tenemos y podemos ir desplegando cada uno de estos puntos a partir de eh las
+12:2912 minutes, 29 secondsramas principales, después las subramas y así sucesivamente, ¿no? Básicamente como una especie de soporte visual para estudios o investigaciones y demás.
+12:3712 minutes, 37 secondsPerfecto. Y de hecho eso también es exportable, ¿okay? Simplemente le podríamos dar clic al botón de download que está aquí a la derecha superior y lo tendríamos listo para usar en cualquier
+12:4512 minutes, 45 secondsproyecto que tengamos. Hemos esperado unos segundos más y acaba de concluir la generación de la infografía que habíamos mandado a preparar. Así que le vamos a dar clic directamente y vamos a ver la
+12:5412 minutes, 54 secondsimagen que nos haya generado el modelo de Nano Banana en este caso. Y es precisamente algo que viene a ser una especie de resumen de las fuentes
+13:0113 minutes, 1 secondconsultadas o tal vez también de las conversaciones que hayamos tenido previamente con Notebook LM. Como podemos ver, es una infografía bastante interesante porque claramente estamos usando el modelo de nano banana, el cual
+13:1013 minutes, 10 secondstiene renderizado de texto bastante limpio y preciso. Y bueno, también el tema de la consistencia, la coherencia a lo largo de todo esto, pues viene a ser
+13:1713 minutes, 17 secondsbastante bueno. Entonces, básicamente podemos crear cualquiera de estos otros entregables interactivos de esta manera.
+13:2313 minutes, 23 secondsCabe resaltar que para mayor control de cada uno de estos entregables interactivos, también podemos incluso setear ciertas configuraciones específicas para que evidentemente
+13:3213 minutes, 32 secondspodamos personalizar mucho más el resultado que nos entregue. Por ejemplo, en este caso me explico qué pasa si, por ejemplo, queremos diseñar algún infográfico en específico de alguna de
+13:4013 minutes, 40 secondslas conversaciones o de únicamente una fuente. Por ejemplo, tendríamos que dirigirnos a la sección de más detalle, en este caso, dándole clic a este botón
+13:4813 minutes, 48 secondsy directamente podemos entrar a este popup en donde podemos personalizar incluso más este entregable interactivo. De hecho, podemos escoger el lenguaje.
+13:5513 minutes, 55 secondsEn este caso, pues evidentemente tendríamos que seleccionar español y también, por ejemplo, podríamos especificar lo que es la orientación de la infografía. Por ejemplo, ahora mismo
+14:0314 minutes, 3 secondsestá en formato landscape, por esa razón se diseñó en formato horizontal, pero podríamos también diseñarlo en formato portraites o bien square, ¿vale? Además
+14:1114 minutes, 11 secondsde eso, también podemos incluso definir el estilo visual que queremos escoger.
+14:1514 minutes, 15 secondsPor ejemplo, en este caso está en default, podríamos escoger alguno de estos diseños en particular, incluso hasta un diseño de estilo profesional. Y después podemos ir configurando cada uno
+14:2314 minutes, 23 secondsde los demás parámetros, como por ejemplo el nivel de detalle, si queremos que sea conciso, detallado o bien estándar por defecto. Y esto es lo más importante, que es básicamente describir la infografía que se quiere crear.
+14:3414 minutes, 34 secondsPrecisamente en este caso pues podríamos referirnos a alguna fuente o alguna parte específica de la conversación y bien también a partes del estilo, ¿vale?
+14:4214 minutes, 42 secondsY esto evidentemente podemos replicarlo de manera bastante rápida a cada una de las demás eh documentos, ¿no? En este caso, por ejemplo, tenemos aquí la tabla de datos. Podríamos también especificar
+14:5014 minutes, 50 secondsexactamente de qué queremos diseñar esa tabla de datos, por ejemplo, si queremos diseñar un reporte. Básicamente lo mismo. Básicamente es como que un segundo nivel de personalización de cada
+14:5714 minutes, 57 secondsuno de estos. Además recordar que no únicamente estamos limitados a subir cada una de estas fuentes de manera manual. De hecho, también como les
+15:0415 minutes, 4 secondscomenté anteriormente, podemos usar el botón de fast research para completar distintas investigaciones y poder recopilar fuentes más rápido, que es precisamente lo que haremos ahora mismo.
+15:1415 minutes, 14 secondsDe hecho, podemos consultar que no solamente tenemos una única opción de research, sino también podemos cambiar de fast a deep research. Y esto básicamente varía en el número de
+15:2215 minutes, 22 secondsfuentes consultadas, que bueno, para fast research es entre una a 10 fuentes consultadas como máximo y para deep research hasta 40 fuentes incluso.
+15:3015 minutes, 30 seconds¿Vale? Esto va a depender bastante del tiempo también de la consulta que le estemos haciendo, el tema del mismo tema y claramente pues al momento de desplegar alguna opción o la otra
+15:3815 minutes, 38 secondstendríamos que tener en cuenta el tiempo de procesamiento. Claramente para Deep Research va a durar mucho más, ya que tiene que recopilar cerca de 40 fuentes aproximadamente, ¿vale? En este caso,
+15:4615 minutes, 46 secondspara hacer el video mucho más rápido, vamos a usar la opción de fast research y le vamos a enviar directamente nuestro prompt para que haga la búsqueda de estas fuentes en la web. Recopila
+15:5415 minutes, 54 secondsfuentes para el tema de sports, analytics y ciencia de datos que estén aplicados en la región de Latinoamérica y directamente le enviaríamos este
+16:0116 minutes, 1 secondprompt y nuevamente tenemos que esperar a que la herramienta de Fast Research haga su trabajo, recopile las fuentes y las pueda voltear directamente dentro de
+16:0916 minutes, 9 secondsnuestro notebook o proyecto en Notebook LM. Entonces, precisamente ahora mismo sale el fast research completado, que si se dan cuenta, pues no ha durado más que
+16:1716 minutes, 17 secondsun par de segundos. Tenemos aquí aproximadamente 10 fuentes consultadas, como les comentaba antes y de hecho podemos revisar cada una, ir aprobándolas o bien importarlas de
+16:2616 minutes, 26 secondsmanera masiva, que es precisamente lo que vamos a hacer. Vamos a importarlas todas y después será cuestión, evidentemente, que las revisemos una a una y vayamos, evidentemente, marcando o desmarcando según nuestra preferencia.
+16:3616 minutes, 36 secondsEvidentemente, no todas las fuentes vamos a poder usarlas porque hay algunas, por ejemplo, que tienen restricciones de uso, como por ejemplo esta última. Entonces, simplemente
+16:4316 minutes, 43 secondstendríamos que buscar alguna otra fuente que la pueda complementar. Claramente todo este notebook también, y eso es algo muy importante, podemos compartirlo con cualquier persona. Simplemente nos
+16:5116 minutes, 51 secondsdirigimos al botón de share o compartir y le damos clic en este caso para poder añadir personas al proyecto o bien generar un link y compartirlo de manera
+16:5816 minutes, 58 secondspública a través de dicho link. Cabe resaltar que evidentemente nosotros podemos también personalizar la experiencia que tengamos con Notebook LM. ¿Cómo así? Aquí en la sección de
+17:0717 minutes, 7 secondsesta herramienta de configurar Notebook, evidentemente podemos también personalizar el estilo de conversación que adopte este asistente de investigación, el cual es notebook Elm.
+17:1617 minutes, 16 secondsPor ejemplo, en este caso está en default, pero claramente podríamos inducirlo a que sea una especie de guía de aprendizaje o bien personalizarlo. Y exactamente lo mismo aplica para la
+17:2517 minutes, 25 secondslongitud de respuestas. Si queremos que sea mucho más conciso, si queremos que sea mucho más explicativo, podríamos también personalizarlo. Ahora bien, ya conocemos a grandes rasgos cómo funciona
+17:3317 minutes, 33 secondsesta herramienta superpererosa de Notebook LM, pero claramente nos podemos dar cuenta que aquí hay una primera gran limitante y es que claramente para hacer todo ese trabajo, en primer lugar, he
+17:4117 minutes, 41 secondstenido que hacerme de manera manual todo esto, ¿okay? He tenido que subir las fuentes yo mismo, hacer las conversaciones con el chat escribiéndole cada una de las de las consultas,
+17:4817 minutes, 48 secondsgenerar los entregables también de manera manual. Hay una solución a todo esto y es que todo esto hoy en día lo podemos automatizar directamente si hacemos la integración que les comento.
+17:5617 minutes, 56 secondsPor un lado, Notebook LM, como el cerebro de todo lo que vamos a tener de conocimiento. Y por otro con Google
+18:0418 minutes, 4 secondsAntiravity, que nos va a permitir hacer, además de cada una de estas funciones de manera automatizada, también poder usar estas fuentes para poder generar activos
+18:1218 minutes, 12 secondsde mayor valor, llámese entregables, llámese aplicaciones. Individualmente cada una de estas dos herramientas, Notebook LM y Google Antigravity, son
+Chapter 4: NotebookLM + Antigravity
+18:1918 minutes, 19 secondsrealmente poderosos. Ahora, combinados son un combo superbutal. Pero claro, tenemos que entender cómo es que cada uno de estos va a funcionar en esta
+18:2818 minutes, 28 secondscombinación, cómo es que funciona realmente esta integración. Por un lado, tenemos que pensar en no LM como una herramienta la cual nos va a permitir
+18:3518 minutes, 35 secondsrecopilar todo ese conocimiento, ya sea por parte de nuestras fuentes o bien de la web, ¿vale? y por otro lado antigravity, el cual nos va a permitir
+18:4418 minutes, 44 secondsejecutar tareas a partir de dicho conocimiento. Haciendo un símil bastante simple para comprender mejor esta parte, tendríamos que Notebook Elem sería el
+18:5218 minutes, 52 secondscerebro, quien posee todo el conocimiento, y por otro lado, Google Antiravity, que sería las manos. juntos son, sin duda, una de las mejores herramientas de Google actualmente.
+19:0219 minutes, 2 secondsEntonces, ya conocemos exactamente para qué sirve Notebook LM y también cómo usarlo en un nivel bastante básico. Pero claro, también necesitamos conocer
+19:1019 minutes, 10 secondsGoogle Antiravity en este caso y que por cierto, si esta va a ser tu primera vez usando este editor de código o bien si quieres reforzar algunos conocimientos fundamentales acerca del mismo, te dejo
+19:1819 minutes, 18 secondspor aquí también otro video en donde puedes aprender y dominar Google Antigravity en tan solo 52 minutos.
+19:2419 minutes, 24 secondsEntonces, en este video directamente vamos a pasar a usar Google Antigravity.
+19:2719 minutes, 27 secondsAsí que abrimos nuestro editor de código agéntico. Ya estamos en Google Antigravity. En este caso tenemos que abrir un nuevo folder. En este caso voy a crear un nuevo proyecto. Tenemos que
+19:3419 minutes, 34 secondsseleccionar el folder del proyecto. En este caso acabo de crear esta carpeta, la cual se llama Combo Brutal Notebook LM. selecciono el folder y directamente se nos abre este nuevo proyecto que es
+19:4319 minutes, 43 secondsen donde vamos a ir creando cada uno de los archivos que necesitemos para poder explorar cada uno de los casos de uso para este video. El primer paso para iniciar este proceso de integración
+19:5219 minutes, 52 secondsentre Antigravity y Notebook LM es un paso muy esencial. En este caso, tenemos que conectarnos al MCP Server de Notebook LM y eso nosotros ya sabemos
+20:0120 minutes, 1 secondhacerlo muy bien. De hecho, tenemos que dirigirnos a los tres puntos de opciones adicionales y después en MCP Servers buscar evidentemente la aplicación de
+20:0820 minutes, 8 secondsNotebook LM. No obstante, el momento de llegar a dicha sección nos podemos dar cuenta de que no hay resultado alguno.
+20:1420 minutes, 14 seconds¿Y por qué ocurre esto? Porque en este caso, esta aplicación de Notebook LM no tiene un MCP Server oficializado por parte de Google. No obstante, lo que sí
+20:2120 minutes, 21 secondssabemos es que Antigravity como tal nos da la capacidad de poder integrar nuestros propios MCP servers. Es decir, en este caso, una alternativa de
+20:3020 minutes, 30 secondssolución para poder conectarnos de todas maneras a esta aplicación podría ser configurar nuestro propio MCP Server para Notebook LM. En este caso es
+20:3920 minutes, 39 secondsprecisamente la idea que se nos vendría en mente, ¿vale? Pero aquí hay un gran problema también y es que un MCP server normalmente lo que requiere es que en
+20:4620 minutes, 46 secondsprimer lugar se instale en un servidor, también se configure, se autentque y se le dé mantenimiento continuo a lo largo del tiempo, cosa que evidentemente
+20:5420 minutes, 54 secondsnosotros pues no quisiéramos hacer porque claramente estaríamos complicándonos mucho. No obstante, para este caso en particular de Notebook LM, podemos encontrar distintos proyectos en
+21:0221 minutes, 2 secondsJHP, los cuales ya han hecho esta integración por nosotros con Antiravity.
+Chapter 5: Repositorio GitHub (notebook-lm-python)
+21:0521 minutes, 5 secondsY es así como hemos llegado a este proyecto en GitHop. en este caso que se conoce como Notebook LM- Python. En este caso, este proyecto hace referencia
+21:1321 minutes, 13 secondsprecisamente a lo que les comentaba antes, que es una API no oficial de Python, la cual evidentemente hace la conexión con Google Notebook LM y que
+21:2121 minutes, 21 secondsademás en segundo lugar le provee de un skill, es decir, de un superpero al momento de ser instalado dentro de Antigravity, evidentemente pueda también
+21:2921 minutes, 29 secondsconocer todo el contexto de tanto las herramientas como el proceso de instalación para que todo vaya de manera correcta. Y aquí hay que tener algo muy
+21:3621 minutes, 36 secondsen cuenta y es que Google Notebook LM no usa directamente la conexión a una API pública de esta misma aplicación de
+21:4421 minutes, 44 secondsNotebook LM, sino que más bien lo que vamos a realizar en vez de conectarnos a una API, en este caso la API tendría que ser Notebook LM. Evidentemente, como estamos diciendo antes, Google no ha
+21:5221 minutes, 52 secondsoficializado esta API. Lo que sí vamos a hacer es en este caso una automatización, una automatización la cual nos va a permitir integrar comandos
+22:0022 minutespara que nosotros podamos tanto ingresar a Notebook LM, autenticarnos y poder desplegar cualquier otra acción que manualmente podríamos realizar de manera fácil. por ejemplo, crear notebooks,
+22:0822 minutes, 8 secondsmandar hacer distintos research, ya sea fast, ya sea deep, poder también incluso generar entregables interactivos y poder conversar con cada uno de nuestras
+22:1622 minutes, 16 secondsfuentes. Y para esto cabe resaltar que evidentemente no vamos a tener que leernos todo este repositorio en GitHop, sino que directamente vamos a tener que usar este prompt de instalación, el cual
+22:2322 minutes, 23 secondsya tiene compilado cada uno de los pasos, al igual que también cada uno de los paquetes y librerías que tienen que instalar a lo largo de todo este proceso para poder integrar Notebook LM con
+Chapter 6: Prompt de Instalación (4 Fases)
+22:3122 minutes, 31 secondsAntigravity. Entonces, directamente tendríamos que hacer únicamente un copy paste de este prompt de instalación y usarlo dentro de Antigravity. Control C,
+22:3922 minutes, 39 secondscontrol V. Simplemente hacemos el copy paste del prompt de instalación.
+22:4222 minutes, 42 secondsClaramente ustedes van a tener acceso a absolutamente todo lo que estamos compartiendo en este video, tanto al prompt de instalación como también directamente a el proyecto de Github y
+22:5122 minutes, 51 secondstambién a los distintos casos de uso que revisemos más adelante, ¿vale? Todo eso va a estar compartido dentro de este repositorio en Google Sheets, así que ustedes tienen el acceso completo.
+22:5822 minutes, 58 secondsEntonces, ponemos a Google Antiigravity y directamente enviamos este prompt.
+23:0123 minutes, 1 secondAhora lo que nosotros tenemos que hacer es bastante simple, ¿okay? Ahí tenemos que esperar a que nuestro agente ejecute cada una de las acciones por fases de manera secuencial y claramente pues
+23:0923 minutes, 9 secondsestar dándole confirmaciones a lo largo del paso a paso. Perfecto. Y podemos ver que después de exactamente un minuto nos ha mandado la confirmación de que esta
+Chapter 7: Instalación en Vivo dentro de Antigravity
+23:1623 minutes, 16 secondsfase A ha sido concluida de manera satisfactoria. En este caso, evidentemente, lo que tenemos que recibir es esta confirmación de cada una de las subfases dentro de esta primera
+23:2523 minutes, 25 secondsfase. Y después, evidentemente, nos recomienda la fase B para poder iniciarla directamente. Simplemente tenemos que escribirle que sí y continuar. Perfecto. Entonces, habiendo
+23:3323 minutes, 33 secondsconfirmado la instalación del skill, ahora sí podemos darle permiso para que proceda con la fase B. Simplemente le decimos lo siguiente. Okay, perfecto.
+23:4123 minutes, 41 secondsEntonces continúa con la fase B y le damos a enter. Y lo que va a hacer el agente, evidentemente, es hacer cada uno de los pasos que le indicamos en dicha fase. Y nuevamente nosotros intervenir,
+23:4823 minutes, 48 secondsconfirmarle y así pasar a la siguiente fase. Esta fase sí es bastante rápida.
+23:5223 minutes, 52 secondsEn realidad lo único que tuvo que haber hecho nuestro agente es, evidentemente, modificar este archivo que es el mcpconcfig.jon, donde básicamente tenemos aquí cada uno
+24:0024 minutesde los MCPs que nosotros estamos usando dentro de nuestra instancia de Google Antigravity. Entonces, en este caso, el único cambio que ha realizado es sumar a esta lista de MCP servers que tenemos
+24:0824 minutes, 8 secondsdisponibles este MCP server de Notebook LM. Cabe resaltar que, evidentemente, la confirmación también nos la envía por chat y directamente nos dice lo siguiente, ¿no? Comenzamos la fase C. En
+24:1724 minutes, 17 secondseste caso nos indica qué es lo que va a realizar. Nosotros únicamente tenemos que en este caso leer la indicación porque aquí tenemos que realizar un único paso manual. Ahora les comento
+24:2524 minutes, 25 secondscuál. Y en este caso, la tarea manual que tenemos que realizar nosotros por nuestra parte es la siguiente. Si nos damos cuenta, nos indica la gente lo siguiente. No tenemos que verificar
+24:3324 minutes, 33 secondsprecisamente las sesiones que tengamos abiertas previamente. En este caso, si no tenemos ninguna sesión abierta, genial. En caso la tengamos, simplemente cerramos dicha sesión de notebook LM en
+24:4224 minutes, 42 secondsel navegador de Chrome. Ahora bien, ese es el punto más importante y es que tenemos que iniciar un proceso de login manual. En este caso, tenemos que abrir
+24:4924 minutes, 49 secondsuna terminal. ¿Cuál terminal podemos usar? En este caso dependiendo de nuestro sistema operativo, si estamos en Windows, podemos usar Windows PowerShell y si estamos en MacOS directamente la
+24:5824 minutes, 58 secondsterminal. En este caso nos dirigimos entonces a PowerShell y directamente tenemos que pegar este comando de Notebook LM login y de esta forma se nos
+25:0525 minutes, 5 secondsva a abrir un pequeño panel para poder loguearnos por primera vez a Notebook LM. Entonces, es simplemente cuestión de esperar unos segundos y se nos abrirá precisamente esta pantalla de sign in.
+25:1525 minutes, 15 seconds¿Qué tenemos que realizar aquí? Tenemos que evidentemente ingresar nuestras gerenciales de Google para ingresar a Notebook LM y estaríamos logueados dentro de Notebook Elm. En este caso es
+25:2325 minutes, 23 secondsprecisamente el notebook que teníamos abierto antes en donde estábamos haciendo nuestras primeras pruebas en esta aplicación y de hecho también tenemos aquí acceso a cada una de las
+25:3125 minutes, 31 secondsdistintas eh de los distintos entregables interactivos que hayamos generado. Claramente es como si nosotros estuviésemos entrando directamente a nuestra sesión como una sesión más. Así
+25:4025 minutes, 40 secondsque podríamos realizar exactamente cualquier acción, podríamos incluso comenzar a chatear, a conversar con cada uno de nuestras fuentes. Es básicamente Notebook LM. Ahora bien, cabe resaltar
+25:4825 minutes, 48 secondsque falta un último paso a terminar en este caso y es que lo que nos falta es simplemente darle un enter, que es precisamente lo que nos está indicando aquí la terminal. ¿Por qué? Porque en
+25:5625 minutes, 56 secondseste caso tenemos que simplemente guardar las credenciales de dicha sesión. En este caso, nosotros nos hemos logueado con la cuenta y credenciales
+26:0326 minutes, 3 secondstienen que ser guardadas en memoria para que este agente, evidentemente, cada vez que queramos iniciar sesión dentro de notebook LM no nos solicite las credenciales. Entonces, simplemente le
+26:1226 minutes, 12 secondsdamos a enter, vamos a esperar unos cuantos segundos y en este caso nos consulta lo siguiente, ¿no? ¿Queres guardarlo en indicación? En este caso le decimos que sí, simplemente escribiendo la y de yes y pues se guarda, ¿no?
+26:2226 minutes, 22 secondsCuando hayamos recibido esta este mensaje de autenticación verde, entonces ya podemos cerrar la terminal y básicamente de esa forma podemos ahora sí decirle a nuestro agente de
+26:3026 minutes, 30 secondsWigravamity lo siguiente. Perfecto, acabo de guardar las credenciales y todo ha corrido de manera perfecta, así considera seguir con la siguiente fase.
+26:3826 minutes, 38 secondsY bueno, comenzamos con la fase D.
+26:4026 minutes, 40 secondsEvidentemente va a hacer las validaciones en la fase C y seguimos. Perfecto. Y acaba de concluir la fase D.
+26:4526 minutes, 45 secondsEn este caso, este proceso, si se han dado cuenta, ha sido bastante rápido, va bastante secuencial también, así que tenemos que realizarlo en orden y siguiendo los pasos que les he dado ahora mismo. Y tenemos aquí la última
+26:5426 minutes, 54 secondsconfirmación, ¿okay? Ya está nuestro servidor de Notebook LM, 100% operativo y listo para actuar como el cerebro y repositorio de nuestro agente de Google Antigavity. Ahora tenemos aquí una
+27:0227 minutes, 2 secondspequeña tabla. Esa tabla básicamente responde a cada una de las acciones que podemos realizar con este MCP server de Notebook LM. Como podemos ver, podemos
+27:1027 minutes, 10 secondshacer distintas acciones, podemos crear notebooks, podemos enviar mensajes para poder conversar con las fuentes. Como podemos ver, a partir de ahora no tendremos que realizar absolutamente nada manual dentro de Notebook LM.
+27:2027 minutes, 20 secondsPerfecto, ahora sí comencemos con los cinco casos de uso que tenemos para este video. Estoy seguro que les van a parecer superinesantes y que con bastante seguridad van a poder
+27:2927 minutes, 29 secondsimplementarlos de manera bastante rápida en sus ideas de proyecto. Entonces, vamos a indicar lo siguiente a nuestro agente de Google Anti Gravity. Necesito
+27:3627 minutes, 36 secondsque crees un primer notebook. en Notebook LM, el cual tenga como tema principal neurociencia del aprendizaje.
+Chapter 8: Caso de Uso #1 — Research Automatizado
+27:4227 minutes, 42 secondsTen en cuenta que todos estos cambios que hagamos en ese primer caso de uso tenemos que guardarlos en nuestra carpeta dedicada para caso de uso uno. Y
+27:4927 minutes, 49 secondsantes de enviar este primer promptis nuestro notebook LM. En este caso, podemos ver que únicamente tenemos el proyecto que habíamos creado antes, que era el de Sports Analytics y Ciencias de
+27:5827 minutes, 58 secondsDatos. En este caso, lo que estamos enviando a hacer como tarea NODKELEM es que nos genere otro proyecto, en este caso con nombre, bajo el tema de neurociencia del aprendizaje. Aún no le
+28:0528 minutes, 5 secondshemos enviado a iniciar ningún proceso de investigación. Así que únicamente nos va a generar este notebook. Le damos a enter y de manera bastante rápida Antigravity lo que comienza a realizar
+28:1428 minutes, 14 secondses lo siguiente. Nos podemos dar cuenta aquí mismo. Ingresa a nuestra herramienta que se conecta al Notebook LM MCP Server y directamente ejecuta una
+28:2128 minutes, 21 secondsprimera acción que puede realizar que es la de Notebook Create que le permite crear evidentemente nuevos proyectos o nuevos notebooks. Le damos a únicamente allow in Workspace. En este caso nos
+28:2928 minutes, 29 secondspide autorización. Tenemos que evidentemente siempre darle a permitir o ejecutar. Nos acaba de confirmar Antiravity que ha generado un nuevo notebook. en este caso con el título de
+28:3828 minutes, 38 secondsneurociencia del aprendizaje. Y dentro de Notebook Elen podemos ver evidentemente que tenemos este nuevo notebook en este caso con cero fuentes de momento. En primer lugar vamos a iniciar un proceso de research. En este
+28:4628 minutes, 46 secondscaso, evidentemente, como les comenté antes, nosotros tenemos dos opciones cuando se trata de research. Podemos iniciar un proceso de research en modo fast, modo rápido o bien una investigación profunda que también se
+28:5528 minutes, 55 secondsconoce como deep research. Entonces, en este caso, para ser un poco más ligero este video, vamos a hacer simplemente el fast research, el cual nos recopila
+29:0229 minutes, 2 secondscerca de unas 10 fuentes aproximadamente y tarda tal vez unos 10 segundos, incluso hasta menos. Hay un punto muy importante a destacar aquí. Nosotros podríamos mandarle exactamente el número
+29:1129 minutes, 11 secondsde fuentes que queremos recopilar. Por ejemplo, como en este caso, vamos a decir lo siguiente. Inicia un proceso de research en modo fast para este notebook de neurociencias del aprendizaje. En
+29:1929 minutes, 19 secondstotal necesito que recopiles cinco fuentes. Perfecto. Y podemos ir viendo aquí el paso a paso que va realizando antigravity, ¿no? En primer lugar, lo que ejecuta es el comando de research
+29:2829 minutes, 28 secondsstart y ahora está consultando el estatus del mismo para ver si ya se recopilaron las fuentes que le hemos solicitado. En este caso, cinco fuentes acerca de dicho tema de neurociencia del
+29:3629 minutes, 36 secondsaprendizaje. Perfecto, ya las tiene. Es por esa razón que está importándolas.
+29:4029 minutes, 40 secondsPrecisamente cada una de estas tres acciones que estamos viendo ahorita son tres de las 32 funciones que nos aparecieron al momento de finalizar la
+29:4729 minutes, 47 secondsfase D y que claramente Antiravity está que las usa en su integración con el MCP Server de Notebook LM. Y perfecto, acaba de terminar esta primera tarea. En este
+29:5529 minutes, 55 secondscaso, de hecho, nos da lo siguiente, ¿no? Tenemos aquí la confirmación y también nos da incluso las fuentes consultadas. Ahora, nosotros también podemos ver esto de manera visual dentro
+30:0330 minutes, 3 secondsde Notebook LM. nos dirigimos a Notebook LM y podemos ver lo siguiente.
+30:0630 minutes, 6 secondsPrecisamente tenemos las cinco fuentes que nos está mencionando Antiravity dentro de Notebook LM. Ahora, acá hay un punto muy importante y es que claramente nosotros, como podemos darnos cuenta
+30:1430 minutes, 14 secondshasta el momento, nosotros ya hemos automatizado por completo el trabajo que realizamos con Notebook LM, ¿vale? Ahora sí ya no estamos realizando comandos
+30:2230 minutes, 22 secondsmanuales, simplemente indicando la antigravity qué es lo que queremos realizar. Por ejemplo, en este caso, ¿qué pasa si nosotros incluso queremos conversar con dichas fuentes? Podríamos
+30:2930 minutes, 29 secondsmandarle una consulta a cualquiera. Por ejemplo, vamos a decir lo siguiente.
+30:3230 minutes, 32 secondsVolvemos a Tigravity y le escribimos lo siguiente. Por favor, necesito que le consultes a Notebook LM cuáles son las cinco conclusiones principales de estas fuentes que ha extraído. Y exactamente
+30:4130 minutes, 41 secondspodemos ver cómo es que Notebook LM comienza a ejecutar la acción que se conoce como Notebook Query, en donde básicamente le estamos enviando una consulta automatizada a través de nuestra integración con Antigravity.
+30:5130 minutes, 51 secondsNotebook LM la recibe consulta las fuentes y nos da la respuesta en función de las mismas, reduciendo a cero las alucinaciones. Ahora, perfecto. Y aquí
+30:5830 minutes, 58 secondstenemos la respuesta que nos ha dado Notebook LM en función a dichas fuentes consultadas. En este caso, nos da exactamente las conclusiones que ha podido recibir por parte de Notebook LM
+31:0631 minutes, 6 secondsy simplemente nos las está copiando y pegando en esta interfaz visual.
+31:1031 minutes, 10 secondsPerfecto. Entonces, hasta el momento sabemos crear un primer notebook dentro de Notebook LM. También sabemos importar fuentes, ya sea en dos modos, en fast
+31:1731 minutes, 17 secondsresearch o bien en deep Research. Y también ahora sabemos cómo hacer las consultas a dichas fuentes y tenerlas aquí mismo a nuestra disposición en Google Antiravity. Ahora, un último paso
+31:2631 minutes, 26 secondssuperinesante y es que si queremos crear distintos documentos interactivos, no necesariamente tenemos que dirigirnos a Notebook LM y hacerlo manualmente.
+31:3331 minutes, 33 secondsTambién podemos solicitárselo en este mismo chat. Así que es directamente lo que haremos a continuación y aprenderemos de hecho un power y es que podemos realizarlo en paralelo, podemos
+31:4231 minutes, 42 secondsenviar a que genere distintos documentos interactivos de manera asíncrona todos al mismo tiempo. Vamos a solicitarle entonces lo siguiente. Por favor,
+31:4931 minutes, 49 secondsnecesito que elabores una infografía resumiendo básicamente los puntos más importantes de estas cinco fuentes que
+31:5631 minutes, 56 secondshas extraído. De hecho, otro punto muy importante es que si nos damos cuenta, justamente en la sección de estudio, podemos ver que esta infografía ha comenzado a generarse. Ahora nosotros
+32:0532 minutes, 5 secondspodríamos enviar a generar distintos documentos interactivos de manera paralela o asíncrona. Esto podríamos hacerlo, por ejemplo, en Google Antiravity. Sabemos que si, por ejemplo,
+32:1332 minutes, 13 secondsingresamos al Open Agent Manager, y en este caso vamos a enviarle exactamente una solicitud similar, por ejemplo, lo siguiente. Necesito que me generes un
+32:2232 minutes, 22 secondsslide deck en función de las cinco fuentes que tengo importadas en mi notebook de neurociencias del aprendizaje.
+32:2932 minutes, 29 secondsPerfecto. Esto mismo lo voy a copiar, lo voy a pegar, se lo voy a enviar ahora mismo a Google Antiravity. Voy a iniciar otra conversación dentro de este mismo workspace y vamos ahora sí cambiar un
+32:3832 minutes, 38 secondspoco el entregable. En este caso va a ser audio podcast y directamente se lo enviamos. También podemos ver que cada uno de estos puntos, cada una de estas
+32:4632 minutes, 46 secondsconversaciones nos va a generar distintos entregables de manera paralela, que es de hecho como podemos trabajar con Notebook Elm para acelerar incluso más la generación de estos tipos
+32:5432 minutes, 54 secondsde documentos interactivos. No tenemos que esperar a que termine uno para iniciar el siguiente. De hecho, es precisamente lo que estábamos haciendo acá. Y otro factor muy importante es el de coexistencia. De hecho, si yo estoy
+33:0233 minutes, 2 secondsen el mismo notebook LM, también puedo darle clic, por ejemplo, a esta opción de video overview y nos va a generar un interactivo en formato video a partir de las fuentes. Así que es lo que voy a
+33:1033 minutes, 10 secondshacer ahora mismo, le voy a generar, no voy a colocar ningún, en este caso, por ejemplo, con el lenguaje podríamos colocar en español Latinoamérica, generar y directamente se nos pasa a
+33:1833 minutes, 18 secondsgenerar el video overview. Como les comento, la capacidad de coexistencia entre Notebook LM y Antigravity en esta integración mediante SAMCP Server es
+33:2633 minutes, 26 secondsbastante robusta. nosotros podemos interactuar a partir de cualquiera de estas dos aplicaciones. Cabe resaltar que a este punto es necesario mencionar la capacidad de generación de distintos
+33:3533 minutes, 35 secondstipos de contenido, ya sea en formato texto, en formato de distintos documentos interactivos que tiene Notebook LM y también de realizarlo
+33:4333 minutes, 43 secondsfuera de nuestros servidores, porque todo este procesamiento lo está realizando en los mismos servidores de Google. Es decir, por generar cada uno de estos documentos o contenido,
+33:5133 minutes, 51 secondsnosotros no estamos gastando absolutamente ni un solo token de nuestro agente de código de Google Antigravity. Eso evidentemente pues tiene algunas ventajas, otras
+33:5933 minutes, 59 secondsdesventajas. Por ejemplo, las ventajas es evidentemente el costo es casi cero o cero. Y en cuanto a la desventajas evidentemente es el tiempo de procesamiento. Por ejemplo, para este
+34:0634 minutes, 6 secondscaso en particular, cada uno de estos documentos a veces demora entre 2 a 5 minutos en generarse. Entonces, es cuestión de que simplemente esperemos.
+34:1334 minutes, 13 secondsPor ejemplo, en este caso ya se nos completó el primer documento interactivo, en este caso la infografía, así que vamos a pasar a abrirla. En este caso podemos ver la infografía en
+34:2034 minutes, 20 secondsformato vertical que claramente está basada en el conocimiento de las cinco fuentes consultadas. Claramente esto podríamos verlo de la siguiente manera.
+34:2634 minutes, 26 secondsTenemos aquí eh el texto de dicha infografía. Ya sabemos exactamente cómo podemos personalizar también cada uno de los parámetros, por ejemplo, para que sea en formato landscape o en cualquier
+34:3534 minutes, 35 secondsotro. Y si queremos que el texto claramente pues sea mucho más conciso.
+34:3834 minutes, 38 secondsTenemos también el resultado de nuestro slide deck en donde básicamente podemos visualizar una presentación completa, en este caso de exactamente las mismas
+34:4634 minutes, 46 secondsfuentes o también podríamos personalizarlo. Por ejemplo, tendríamos los siguientes slides y como podemos ver es una presentación bastante limpia en términos de texto e imágenes y también
+34:5434 minutes, 54 secondsevidentemente tenemos nuestro audio podcast. En este caso se va a reproducir de la silla.
+34:5934 minutes, 59 secondsImagina esta escena, eh, a ver, seguro que a mucha gente le suena. Alguien pasa 5 horas seguidas sentado en un escritorio la noche antes de una presentación vital o de un examen
+35:0835 minutes, 8 secondscrucial y pues claramente nos ha generado un audio de 25 minutos y medio. Entonces es increíblemente una funcionalidad que a la cual le podemos sacar mucho provecho.
+35:1835 minutes, 18 secondsPerfecto. Y ya tenemos también nuestro vídeo overview. En este caso también podríamos visualizarlo entonces y tendríamos lo siguiente.
+35:2435 minutes, 24 secondsHola, arrancamos de lleno con esta exploración visual sobre la mecánica biológica del aprendizaje. A ver, piénsenlo un segundo. Casi siempre
+35:3135 minutes, 31 secondsasociamos la educación con libros, exámenes interminables o aulas cerradas.
+35:3635 minutes, 36 secondsPero aprender, aprender no es solo en sentido francar con en donde claramente podemos ver que es una grabación de una clase, por así
+35:4335 minutes, 43 secondsdecirlo, donde muestra tanto en audio y también en presentación la información que ha podido extraer de las fuentes.
+35:4935 minutes, 49 secondsEntonces, es básicamente algo inimaginable, algo a lo cual le podemos sacar mucha utilidad. Es por esa razón que al inicio del video les comentaba acerca de lo poderoso que es Notebook
+35:5735 minutes, 57 secondsElm por sí solo, pero incluso más poderoso aún cuando lo combinamos junto con Google Antiravity. Y es que claramente se convierte en un sistema el
+36:0636 minutes, 6 secondscual nos ahorra cientos de dólares muy probablemente y también que cada una de estas funcionalidades son superútiles para cualquier industria o giro de
+36:1336 minutes, 13 secondsnegocio o fin, propósito que queramos utilizar. Ya sea para un profesor quien está preparando algunas clases para sus alumnos o tal vez para un creador de
+36:2036 minutes, 20 secondscontenido que está publicando en distintos tipos de formato, no solamente en formato texto, también en formato audio, video, presentaciones para, por ejemplo, presentar a los clientes,
+36:2936 minutes, 29 secondsmuchas cosas más. Y precisamente de esto último que les comentaba para creación de contenido es que tenemos este segundo caso de uso en donde aprenderemos a
+36:3736 minutes, 37 secondscrear un pequeño sistema que nos permita elaborar contenido en un estilo que nosotros establezcamos como nuestra propia marca. Entonces, para este
+36:4536 minutes, 45 secondssegundo caso de uso, vamos a seguir explorando las funcionalidades del Notebook LM con o la integración de Google Antigavity y vamos a decir lo siguiente a nuestro agente. Me ayudes a
+36:5336 minutes, 53 secondscrear dos notebooks dentro del notebook LM. Por un lado, el notebook de publicaciones y por otro, el notebook de
+Chapter 9: Caso de Uso #2 — Máquina de Contenido
+37:0137 minutes, 1 secondproductividad con IA. Perfecto, se lo enviamos. Es lo que vamos a hacer con estos dos cuadernos. En primer lugar, con el cuaderno de productividad con IA le enviaremos una tarea que sea que
+37:1037 minutes, 10 secondsinicie una investigación rápida para que pueda recopilar por lo menos 10 fuentes acerca de un tema en específico que tenga que ver con productividad con. Y
+37:1837 minutes, 18 secondsen el segundo notebook lo que vamos a elaborar básicamente es como que una recopilación de todas nuestras publicaciones entre comillas. En este caso, evidentemente, para hacer un
+37:2537 minutes, 25 secondsejemplo mucho más práctico, vamos a eh copiar un estilo de redacción, por ejemplo, de algún blog especializado. Ya veremos cuál es. Y por mientras, evidentemente, antigravity se ha ocupado
+37:3337 minutes, 33 secondsde crear tanto las carpetas de publicaciones como también productividad con IA. Así que esto mismo lo podemos ver también dentro de nuestra interfaz de notebook LM. Simplemente tenemos que
+37:4137 minutes, 41 secondsrefrescar la página y podemos ver que tenemos estas dos carpetas, ¿vale?
+37:4437 minutes, 44 secondsEntonces vamos a enviarle esa tarea de fast research para la carpeta de productividad con IA. Recopila 10 fuentes haciendo un fast research en el
+37:5237 minutes, 52 secondsnotebook de productividad conía, en donde pues precisamente investiguemos acerca de los mejores conceptos acerca de este tema. Por mientras, mientras que
+38:0038 minutesNotebook Elm se ocupa de completar aquí las fuentes de este notebook, nosotros iremos recopilando algunas de nuestras publicaciones. Aquí podríamos, por ejemplo, complementar con alguna de las publicaciones que habíamos tenido antes.
+38:0938 minutes, 9 secondsPor ejemplo, si publicamos algún eh post en distintas redes sociales, Instagram, LinkedIn, Facebook, etcétera, o tal vez también, por ejemplo, de algún blog
+38:1738 minutes, 17 secondsespecializado o seguir exactamente lo que queremos ahora, que es como copiar un estilo, ¿vale? Tomarlo como referencia. En este caso he entrado a esta revista especializada en desarrollo
+38:2638 minutes, 26 secondsy básicamente lo que voy a hacer es abrir varias ventanas, varias pestañas y cada una de estas URLs directamente las voy a adjuntar, importar dentro de nuestro notebook de publicaciones.
+38:3638 minutes, 36 secondsEntonces, para adjuntar URLs directamente voy a addources y en la sección de websites directamente tendría que pegar cada una de estas. Le doy a control V y con un delimitador de coma
+38:4438 minutes, 44 secondspegar las siguientes fuentes. ¿Vale? Y perfecto, están aquí las cuatro fuentes que acabamos de importar y están cargando directamente. Y ahora sí podemos volver a nuestro Google
+38:5238 minutes, 52 secondsAntigravity. En este caso ya nos ha confirmado que se han importado 10 fuentes, precisamente son las que están aquí, ¿vale? Entonces, ahora lo que queremos hacer es evidentemente tomar el
+39:0039 minutestema de investigación que evidentemente hemos mandado hacer a Notebook LM en la recuperación de fuentes y fusionarla con nuestro estilo de redacción. Es decir, que de este tema de investigación
+39:0939 minutes, 9 secondspodamos armar un artículo en este caso en función a este estilo de redacción o a este tono o a esta personalidad o a esta marca, básicamente. Entonces, para
+39:1739 minutes, 17 secondsello lo que le vamos a decir a Google Antiravity es lo siguiente. Necesito que generes un brief de contenido a partir de las fuentes consultadas en el
+39:2439 minutes, 24 secondsnotebook de productividad con Ian. Esa es una primera tarea. Ahora, la segunda tarea será que extraigas el estilo de redacción, la marca, el tono,
+39:3339 minutes, 33 secondsabsolutamente todo para que sea una guía perfecta acerca de cómo redactar en ese mismo estilo a partir de las fuentes que he podido añadir manualmente en nuestro
+39:4139 minutes, 41 secondsnotebook de publicaciones. Cortamos ahí, se lo enviamos como prompt y precisamente estas dos tareas me las va a completar ahora mismo en mi carpeta
+39:4939 minutes, 49 secondscaso de uso dos, que por cierto, como podemos ver aquí me ha creado otras carpetas, así que básicamente son las mismas que estoy usando, ¿vale? Y perfecto. Podemos ver aquí que Antigravity está consultando mediante el
+39:5639 minutes, 56 secondsnotebook MCP Server, tanto las fuentes para poder elaborar precisamente este reporte o este brief de contenido y
+40:0440 minutes, 4 secondstambién está consultando las fuentes del otro notebook, el de publicaciones, para poder, evidentemente usar más adelante estas fuentes y convertirlas en unas
+40:1340 minutes, 13 secondsinstrucciones para copiar ese estilo de redacción. Perfecto. Entonces, a partir de todas estas acciones tomadas dentro de Notebook LM, ha podido elaborar dos documentos principales. En primer lugar,
+40:2240 minutes, 22 secondsel brief de contenido, que es precisamente el que estamos viendo ahora mismo en pantalla, que es básicamente lo siguiente. Esto ha nacido a partir de el documento interactivo que nos ha
+40:2840 minutes, 28 secondsgenerado como reporte, ¿vale? Y también, evidentemente, ha generado la guía de estilo de redacción, en este caso detallando exactamente cómo es que es la
+40:3640 minutes, 36 secondsvoz de marca e identidad de esta plataforma, de este blog especializado en temas de desarrollo. Perfecto. Y ahora sí que ya tenemos estos dos componentes, podemos pasar a crear nuestra publicación, en este caso un
+40:4540 minutes, 45 secondsartículo especializado sobre el tema de productividad con IA. Entonces, ahora si en función al brief de contenido acerca del tema de productividad con IA, genera
+40:5240 minutes, 52 secondsun artículo especializado en base a este tema, pero siguiendo de manera estricta la guía de estilo de redacción que acabamos de definir previamente. Y ahora
+41:0141 minutes, 1 secondsí, cabe resaltar que, evidentemente esta generación de contenido no la va a realizar Notebook LM, esta generación de contenido la va a realizar Google
+41:0841 minutes, 8 secondsAntiravity, ¿vale? Notebook simplemente nos va a servir y de mucha ayuda para el proceso de investigación, de
+41:1641 minutes, 16 secondsrecopilación de fuentes. Pero claro, para la generación de contenido como tal, no es la mejor herramienta. Por esa razón que esta integración entre ambas herramientas es bastante poderosa,
+41:2441 minutes, 24 secondsporque lo que no tiene una herramienta en cuanto a creatividad inventiva como lo es Notebook LM, simplemente es una investigación netamente determinística,
+41:3141 minutes, 31 seconds100% objetiva en función a fuentes, mientras que Google Anti Gravity tiene cierta capacidad de creatividad. ¿Okay?
+41:3841 minutes, 38 secondses por esa razón que le estamos enviando a hacer esa tarea de creación de contenido. Entonces, es muy importante que sepamos saber exactamente el punto exacto y el fin para el cual usar cada
+41:4641 minutes, 46 secondsuna de esas herramientas dentro de esta integración. Perfecto. Entonces, a este punto ya completado este artículo especializado en función al tema de
+41:5341 minutes, 53 secondsproductividad con IA. Entonces, aquí nos envía la confirmación y evidentemente podemos ver que nos ha generado un archivo pund el cual tiene nombre artículo especializado y vamos a pasar a
+42:0242 minutes, 2 secondsabrir a continuación. En este caso, evidentemente, lo que nos ha generado ha sido bastante personalizado al estilo de xda de las fuentes que les he enviado.
+42:1042 minutes, 10 secondsEntonces, por ejemplo, nada más podemos ver el contraste entre un artículo que es genéricamente generado con inteligencia artificial versus este, que es básicamente un artículo que está que
+42:1842 minutes, 18 secondssigue una marca predefinida. En este caso tenemos aquí un título bastante único y también si nos damos cuenta cada uno de los párrafos podemos ir leyendo
+42:2642 minutes, 26 secondsque es bastante digamos la redacción es bastante original, ¿vale? Y es precisamente lo que estábamos buscando.
+42:3342 minutes, 33 secondsBásicamente esto, de hecho, podríamos incluso hasta sistematizarlo para poder generar una máquina de contenido. Ahora sí, pasamos al caso de uso número tres.
+42:4042 minutes, 40 secondsEn este caso vamos a ver algo mucho más interesante que ya es el segundo nivel.
+42:4442 minutes, 44 secondsEn este caso, evidentemente, hemos estado eh jugando con las funcionalidades de Notebook LM a un nivel inicial en donde podemos importar
+42:5142 minutes, 51 secondsfuentes, hacer consultas, crear documentos interactivos. a partir de estas fuentes, poder evidentemente usarla para distintos fines como por ejemplo este, el de creación de
+42:5842 minutes, 58 secondscontenido, creación de audio podcast, creación de presentaciones y muchas otras cosas más. Pero ahora lo que veremos es algo totalmente distinto. A partir de estas fuentes crearemos
+43:0743 minutes, 7 secondssistemas, crearemos aplicaciones, landing pages y también algo que le va a parecer superlco y que lo veremos en el caso de uso número cuatro. Pero antes,
+43:1443 minutes, 14 secondscaso de uso número tres, vamos a diseñar una landing page en función a un producto que estemos vendiendo de manera bastante verticalizada o algún servicio
+Chapter 10: Caso de Uso #3 — Landing Page Custom
+43:2343 minutes, 23 secondsque ustedes tengan. Evidentemente es algo 100% personalizable. Vamos a ver a continuación. Como les había comentado antes, Notebook Elm no solo nos permite realizar investigaciones, también nos
+43:3043 minutes, 30 secondspermite crear, construir aplicaciones web. En este caso, lo que vamos a realizar es construir una landing page de manera bastante rápida y 100% personalizada. En este caso,
+43:3843 minutes, 38 secondsevidentemente, el producto o productos que estoy tratando de vender a través de esa landing page es la de ropa de invierno. Y para eso, evidentemente,
+43:4543 minutes, 45 secondstengo este pequeño diseño en donde tenemos toda la información. ¿Qué vamos a hacer con esta información?
+43:5043 minutes, 50 secondsBásicamente lo que vamos a hacer es volcar toda esta información en un notebook dedicado dentro de notebook LM a toda la información referente a
+43:5843 minutes, 58 secondsnuestra empresa, productos, oferta, absolutamente cualquier cosa que queramos ofrecer a través de esta landing page. Entonces vamos a hacerlo manualmente, al menos los primeros pasos. Vamos a crear un nuevo notebook.
+44:0744 minutes, 7 secondsEn este caso le vamos a poner de nombre landing page, ropa de invierno. Y básicamente lo que voy a hacer es subir cada una de las fuentes que tengo. En este caso, básicamente solamente sería
+44:1544 minutes, 15 secondsesta fuente. Y vamos a ver, en primer lugar que e Notebook LM también tiene la capacidad de poder escanear visualmente
+44:2344 minutes, 23 secondsmediante su capacidad de visión computacional cada una de las imágenes que nosotros podamos también compartirle como fuentes. En este caso, por ejemplo, de la siguiente forma. Le estoy
+44:3244 minutes, 32 secondscompartiendo una imagen en formato web p y claramente nobooken va a poder extraer la información, que de hecho aquí nos ha
+44:3944 minutes, 39 secondspasado el resumen de manera automática, de esta misma fuente, ¿no? Claramente aquí nosotros si tuviésemos más fuentes de los productos o servicios que estemos ofreciendo, queremos ofrecer en esa
+44:4744 minutes, 47 secondslanding page, podemos simplemente colocarla. Tener en cuenta que dentro de este mismo notebook, la idea es cargarle todos los documentos referentes a la
+44:5544 minutes, 55 secondsinformación de nuestra empresa. La idea es que se convierta en una especie de base de conocimiento que contenga absolutamente toda la información de cualquier oferta de producto o servicio
+45:0245 minutes, 2 secondsque queramos ofrecer a través de algún medio digital, por ejemplo, alguna página web, alguna landing page, etcétera. Entonces, para este caso en particular, ya que tenemos esta primera
+45:1045 minutes, 10 secondsfuente, la cual contiene absolutamente toda la información del productos, la cual es la siguiente. La idea ahora mismo es decirle a Google Antiravity que
+45:1745 minutes, 17 secondsconsulte esta primera fuente y que extraiga toda la información.
+45:2145 minutes, 21 secondsEvidentemente Notebook LM lo hará por nosotros, así que vamos a hacerlo ahora mismo. Tengo un notebook, en este caso de nombre landing page, ropa de
+45:2945 minutes, 29 secondsinvierno. Dentro de este notebook, actualmente tengo una única fuente, la cual es blex.Pp, web P, la cual está en formato de imagen. Necesito que
+45:3645 minutes, 36 secondsextraigas la información de la misma, la coloques en un documento resumen en donde pueda visualizar cada uno de los lineamientos generales y también muy
+45:4445 minutes, 44 secondsespecíficos del producto y también de la marca. En este caso, el nombre de la marca, el producto, el tipo de prendas que ofrece, por qué es una marca que puede diferenciarse y más atributos
+45:5245 minutes, 52 secondscomerciales que pueda destacar en una landing page. Entonces, directamente vamos a ver que Google Antigravity va a localizar exactamente este notebook,
+46:0046 minutes¿vale? Este notebook y va a poder acceder a esta información. Entonces, es precisamente lo que está haciendo ahora mismo y que ya terminó de hacer Google Antigravity en este primer resumen, ¿no?
+46:0846 minutes, 8 secondsPodemos ver, evidentemente, que ha extraído la marca de manera correcta, al igual que los productos específicos y demás características. Ahora bien, la idea es poder diseñar una landing page a
+46:1646 minutes, 16 secondspartir de esta fuente, que de hecho si ustedes tienen algunas más podrían directamente sumarlas a este a esta sección de fuentes de este notebook y la idea sería, evidentemente, como les
+46:2446 minutes, 24 secondscomenté antes, convertirla en una base de conocimiento, en una knowledge base.
+46:2846 minutes, 28 secondsBásicamente esa es la idea. Entonces, ahora le vamos a indicar lo siguiente.
+46:3146 minutes, 31 secondsPerfecto. que tenemos toda la información acerca de nuestros productos y de nuestra marca, necesito que me generes una landing page bastante profesional, interesante y también que
+46:4046 minutes, 40 secondstenga buen acabado estético, promocionando principalmente el producto de Rory Sueter y que también evidentemente pues contenga mi marca, la de Bulks. Ten en cuenta que la idea es
+46:4946 minutes, 49 secondsdestacar lo más importante de toda la marca y hacer una especie de landing page que realmente convenza a nuestro comprador. efecto, ya se ha completado
+46:5746 minutes, 57 secondsde construir nuestra landing page. De hecho, también la ha desplegado nuestro local host, así que directamente le podemos dar clic y visualizar exactamente cuál es el resultado. En
+47:0547 minutes, 5 secondseste caso, si nos damos cuenta, tenemos un filtado bastante interesante. En este caso, la capacidad más importante a destacar es la de personalización. ¿Por qué? Porque en este caso, evidentemente, nosotros hemos recopilado información
+47:1347 minutes, 13 secondspropia de nuestra empresa, productos o servicios. Y esto lo hemos, evidentemente, usado como base de conocimiento para poder construir
+47:2147 minutes, 21 secondsnuestra landing page, ¿vale? Entonces tenemos lo siguiente. En este caso, por ejemplo, la marca era la de Bulks, que está perfecto. El producto principal en este caso era el Rori Suer y tenemos
+47:2947 minutes, 29 secondsaquí imágenes que están relacionadas a eso mismo, ¿no? Tenemos aquí la sección, por ejemplo, de eh las marcas que estarán relacionadas a este producto y,
+47:3747 minutes, 37 secondspor ejemplo, más características que destaquen las principales ventajas comparativas de este producto frente a las de la competencia. También tenemos,
+47:4547 minutes, 45 secondspor ejemplo, aquí algo relacionado al tema de moda ética y sostenible, que es precisamente lo que también se destacaba en la imagen que les había mostrado al inicio, que es algo muy interesante porque se ha mantenido todo ese
+47:5347 minutes, 53 secondscontexto. También tenemos acá, por ejemplo, compra con total confianza, una de las miles de reseñas, cinco estrellas gratis. Claramente es una landanting page que ha cumplido con el objetivo,
+48:0248 minutes, 2 secondspero claramente no es la mejor. Ahora, si quieres aprender a generar landing pages, páginas web, aplicaciones, dashboards, interfaces en general de
+48:1148 minutes, 11 secondsmanera ultra profesional y estética, te dejo un video aquí en donde vas a aprender a usar Stitch 2.0 y poder también hacer su integración con Google
+48:1848 minutes, 18 secondsAntiravity y podrás sacarle el máximo provecho para que puedas tener los mejores diseños posibles en tus aplicaciones. Entonces, ya con este caso de uso, hemos podido demostrar que en
+48:2748 minutes, 27 secondsfunción al notebook que creemos, a las fuentes que recopilemos, a la información que trabajemos dentro de nuestros proyectos de notebook LM, también podemos crear en primer lugar
+48:3548 minutes, 35 secondslanding pages, que son básicamente páginas web estáticas sin datos en movimiento, pero también vamos a ver, y es que estos dos casos de uso son
+48:4248 minutes, 42 secondsprincipalmente los dos que considero más importantes de todo este video y es que claro, podemos también desarrollar videojuegos y aplicaciones web. Ahora,
+48:5048 minutes, 50 secondsestos dos tienen un común denominador y es que vamos a trabajar el documento de requisitos del producto de cada uno de
+48:5848 minutes, 58 secondsestos casos de uso en el mismo Notebook LM, como si fuese únicamente un proyecto cerrado dentro del cual guardemos absolutamente toda la información para
+49:0549 minutes, 5 secondsestos y que Google Antigavity simplemente se ocupe de hacer el desarrollo, la parte técnica. Vamos a ver a continuación. Para ese tercer caso de uso, vamos a desarrollar un
+Chapter 11: Caso de Uso #4 — Space Shooter 2D
+49:1449 minutes, 14 secondsvideojuego. En este caso, básicamente, vamos a desarrollar un videojuego bastante básico. En este caso es uno que se conoce como Space Shooter en 2D. Y
+49:2249 minutes, 22 secondspara esto vamos a tener que tener en cuenta que vamos a usar dos cosas muy importantes. En primer lugar, vamos a hacer un pequeño research, una
+49:3049 minutes, 30 secondsinvestigación acerca de cómo desarrollar este tipo de videojuegos en particular.
+49:3649 minutes, 36 secondsEso por un lado, el tema de las puentes y también por otro vamos a generar dentro de este notebook de Notebook LM
+49:4349 minutes, 43 secondsun documento de requisitos del producto, un PRD. Básicamente vamos a especificar
+49:5049 minutes, 50 secondsexactamente cada uno de los requisitos exactos que tiene que tener nuestro producto para que sea una primera
+49:5749 minutes, 57 secondsversión de nuestro Space Shooter en 2D, que básicamente será un videojuego.
+50:0150 minutes, 1 secondVamos a ello. Entonces, nos dirigimos a Antigata, vamos a desarrollar un videojuego. En este caso será el videojuego conocido de Space Shooter en 2D. Ahora bien, para ello, en primer
+50:1050 minutes, 10 secondslugar necesito que crees un primer notebook, le pongas el nombre que más quieras y dentro del mismo comienzas a investigar usando Fast Research con por
+50:1850 minutes, 18 secondslo menos 10 fuentes cómo desarrollar este videojuego en específico. Perfecto.
+50:2350 minutes, 23 secondsLe enviamos esa solicitud y directamente sabemos qué es lo que va a hacer Antiravity. Perfecto, ya estamos aquí en el notebook de Space Shooter 2D Dep
+50:3050 minutes, 30 secondsGuide y podemos ver también que ya nos importó las 10 fuentes que le solicitamos. ¿Vale? Ahora bien, si bien es cierto es un primer paso, también
+50:3850 minutes, 38 secondspodemos incluso pedirle más información complementaria. Por ejemplo, podríamos pedirle acerca de cuáles son las mejores prácticas de desarrollo de videojuegos en general, recomendaciones acerca de
+50:4650 minutes, 46 secondslas tecnologías que podemos usar para esto. Cada una de estas consultas también podemos realizarlas y después complementarlas de manera bastante inteligente. ¿Por qué? Porque lo que
+50:5350 minutes, 53 secondsvamos a hacer a partir de estas fuentes es generar un resumen con Notebook LM, ¿okay? Vamos a generar un resumen, tal vez por ejemplo, un reporte, que es lo
+51:0151 minutes, 1 secondque habíamos hecho antes, y a partir de ese reporte poder generar nuestro documento de requisitos del producto. En este caso, el producto, evidentemente, sería nuestro desarrollo del videojuego,
+51:0951 minutes, 9 secondsSpace Shooter 2D. Ahora bien, hay que entender muy bien exactamente qué es un PRD y por qué es importante y una de las mejores combinaciones eh en cómo
+51:1651 minutes, 16 secondsactualmente puedo llegar a usar Notebook LM de manera bastante estratégica y que claramente nosotros podemos tener todos los requisitos de un único producto
+51:2351 minutes, 23 secondsdentro de un proyecto de Notebook LM y no combinar estos requisitos con alguna funcionalidad externa que podemos encontrar tal vez por ahí en la web.
+51:3151 minutes, 31 secondsEntonces es muy importante, por ejemplo, cuando son proyectos cerrados como estos. Ahora bien, como les comento, ¿qué es un PRD? Un PRD básicamente es un plano que les permite conocer a los
+51:4051 minutes, 40 secondsdesarrolladores qué es exactamente lo que tienen que desarrollar para que el producto final esté completo, de forma tal que, evidentemente, se les reduzca
+51:4851 minutes, 48 secondspor completo la capacidad de alucinar o crear nuevas funcionalidades que no estén en este PRD. Ahora, un punto muy importante, ¿por qué nosotros no estamos
+51:5651 minutes, 56 secondsdesarrollando este PRD, este documento de requisitos del producto dentro del mismo Notebook Elm? Y es que Notebook Elm, si bien es cierto es una excelente
+52:0452 minutes, 4 secondsherramienta para poder conversar con nuestras propias fuentes, no es la mejor generando contenido. De hecho, únicamente vamos a usar Notebook Elm en
+52:1252 minutes, 12 secondseste caso de uso para la parte de investigación, únicamente las fuentes y después en función al resumen que podamos construir en Notebook ElM a
+52:1952 minutes, 19 secondspartir de esas fuentes poder generar este PRD y luego de generar este PRD evidentemente poder tener nuestro producto que en este caso será space
+52:2752 minutes, 27 secondsshooter en 2D. Entonces tenemos todas las fuentes listas, ¿vale? Tenemos aquí las fuentes que acaba de importar Notebook y también tenemos aquí la confirmación, ¿no?, de que se terminó el
+52:3552 minutes, 35 secondsproceso. Listo. Perfecto. Entonces, ahora sí podemos comenzar a solicitarle un reporte compilado de absolutamente todo lo que necesitamos saber para poder desarrollar nuestro primer videojuego.
+52:4552 minutes, 45 secondsEn este caso, vamos a decirle entonces lo siguiente. A partir de todas las fuentes que has recopilado en este notebook, necesito que generes un reporte final en donde des exactamente
+52:5352 minutes, 53 secondsel paso a paso según las fuentes, de cómo desarrollar este videojuego de Space Shooter en 2D, al menos en su primera versión. considera también las
+53:0053 minutesbuenas prácticas y mejores tecnologías recomendadas. Perfecto, ya tenemos por completo entonces este reporte de desarrollo de videojuego, en este caso para Space Shooter en 2D. Y claramente,
+53:0953 minutes, 9 secondscomo podemos ver, hemos externalizado por completo toda esta fuerza de investigación. Ahora le toca el turno a Google Anti Gravity, en donde a partir de este documento va a pasar a diseñar
+53:1853 minutes, 18 secondseste videojuego. Claramente, como vamos a empezar una parte de código un poco más exhaustiva, vamos a cambiar de modelo, en este caso para el de Cloud
+53:2553 minutes, 25 secondsSonet 4.6. Así que directamente le diremos lo siguiente. Perfecto, ya tenemos aquí el documento de reporte desarrollo videojuego. Necesito que en
+53:3453 minutes, 34 secondsfunción a lo que tengas en dicho documento, pases a desarrollar el videojuego de Space Shoot 32D. Tómalo como si fuera un documento guía a partir del cual tengas que elaborar este
+53:4253 minutes, 42 secondsproducto y listo. Siempre es bueno en este caso complementar con referencias, por ejemplo, 02 reporte desarrollo videojuego para que lo tenga
+53:5053 minutes, 50 secondsdirectamente en cuenta y le damos a enter. Y ahora sí tenemos que esperar a que se inicie y culmine este proceso de desarrollo de videojuego de space.
+53:5653 minutes, 56 secondsshooter en 2D. Perfecto. Y en este caso acaba de crear este videojuego, de hecho también lo ha desplegado en esos local host para que podamos hacer las pruebas correspondientes y podemos ver
+54:0354 minutes, 3 secondsexactamente que también nos indica, ¿no?, qué se ha implementado punto por punto. Perfecto, vamos a probarlo. Y vemos que el resultado ha sido bastante bueno. De hecho, tenemos aquí como que
+54:1154 minutes, 11 secondsuna pantalla de inicio del juego. Le damos, por ejemplo, a start game y vemos que el juego es bastante bueno, o sea, es cuestión de simplemente tratar de esquivar eso, pero wow, acabo de perder.
+54:2054 minutes, 20 secondsPero bueno, podemos ver que es que el resultado es genial. ¿Por qué? Porque básicamente Antibid ha tenido el contexto completo de cada una de las
+54:2854 minutes, 28 secondsfuncionalidades que tiene que desarrollar para este videojuego y en realidad los resultados son tanto rápidos como también de alta calidad como podemos ver. Perfecto. Y ahora
+54:3554 minutes, 35 secondshemos llegado al caso de uso número cinco, el último y a su vez también más importante de todos. En este caso, esta aplicación lo que nos va a permitir
+54:4254 minutes, 42 secondsrealizar es una generación en formato PDF de un plan personalizado en función a los campos que ingrese de algún
+54:5154 minutes, 51 secondspaciente o algún cliente, ¿vale? En este caso vamos a iniciar entonces este caso de uso de manera bastante sencilla. Como siempre tenemos que indicarle a Google
+Chapter 12: Caso de Uso #5 — App de Planes de Alimentación
+54:5954 minutes, 59 secondsAntiravity queremos en primer lugar si queremos personalizar este plan de alimentación, evidentemente tendríamos
+55:0655 minutes, 6 secondsque investigar muy bien acerca de cuáles son los factores o variables principales los cuales determinan exactamente un plan de alimentación a seguir. En este
+55:1455 minutes, 14 secondscaso pueden ser muchas variables, por ejemplo, el género, la actividad durante el día, la talla, el peso, etcétera.
+55:2155 minutes, 21 seconds¿Vale? Entonces, queremos mapear absolutamente cada uno de estos y en función a estos poder generarle un plan personalizado, ya sea en cuanto al
+55:2955 minutes, 29 secondsconteo de calorías, consumo de macronutrientes y muchas cosas más que sean mucho más especializadas. La idea es que esta aplicación sea bastante
+55:3755 minutes, 37 secondsespecializada y eso podemos lograrlo haciendo una investigación dentro del notebook LM. Entonces, es precisamente eso lo que vamos a pasar a investigar.
+55:4455 minutes, 44 secondsPodemos a indicarle a Googleit lo siguiente. Okay, estamos iniciando el caso de uso número cinco. Crea la carpeta del caso de uso número cinco y automáticamente después crea un notebook
+55:5255 minutes, 52 secondsdentro de notebook LM referente a la generación de planes personalizados de alimentación. Aquí vamos a mandar dos investigaciones en paralelo. En primer lugar, vamos a mandar una investigación
+56:0056 minutespara saber exactamente qué factores intervienen dentro del proceso de creación de planes personalizados de alimentación. Y en segundo lugar, vamos a investigar acerca de consumo calórico,
+56:0956 minutes, 9 secondsmacronutrientes y otros factores que afectan la alimentación en las personas. Entonces vamos a enviarle este prompt.
+56:1556 minutes, 15 secondsEvidentemente eso tendríamos que personalizarlo en función nuestros objetivos, así que vamos a darle enter y vamos a esperar unos cuantos segundos.
+56:2156 minutes, 21 secondsPerfecto. Y ya tenemos aquí las fuentes importadas dentro de Notebook LM. Como podemos ver, tenemos aquí el notebook de planes personalizadas de alimentación y también cada una de las fuentes acaba de
+56:2956 minutes, 29 secondsimportar. Ahora, lo que vamos a hacer, en segundo lugar, es algo muy importante. Tenemos que determinar exactamente en base a qué variables nuestra aplicación va a poder generar cada uno de estos planes personalizados.
+56:3956 minutes, 39 secondsEntonces, eso tenemos que extraerlo directamente desde Notebook LM. Y para eso tenemos que enviarle un query, el cual evidentemente no vamos a hacer de manera manual desde la interfaz de
+56:4756 minutes, 47 secondsnotebook LM, sino que directamente lo haremos desde Antigravity. Vamos a indicar lo siguiente. Perfecto. Entonces ahora lo que necesito es que determines
+56:5556 minutes, 55 secondsen un listado bastante completo, profesional y especializado, cuáles son todas aquellas variables que tengo que incluir si lo que necesito es
+57:0357 minutes, 3 secondsautomatizar el proceso de formulación de planes personalizados de alimentación.
+57:0857 minutes, 8 secondsDame en función a las fuentes que has encontrado, cuáles son los 20 factores o variables más importantes a tener en cuenta y cómo cada uno de estos puede estar interrelacionado o se complementa.
+57:1857 minutes, 18 secondsEsto tienes que realizarlo dentro de Notebook LM, precisamente consultando las fuentes que has importado hace un momento. Perfecto. Entonces, le enviamos esa consulta y esperamos unos segundos.
+57:2757 minutes, 27 secondsPerfecto. Y notebook elm ha terminado de elaborar esta respuesta y tenemos aquí el resumen completo dividido en distintos grupos de cada una de las variables que intervienen en este
+57:3557 minutes, 35 secondsproceso. Ahora bien, lo que viene a continuación es lo más importante y tenemos que elaborar nuevamente este PRD, [resoplido] en este caso el documento de requisitos del producto.
+57:4357 minutes, 43 seconds¿Cómo así vamos a elaborarlo? Esto sí tenemos que hacerlo directamente dentro de Google Antigravity. Obviamente tenemos que hacerlo con la información que hemos extraído de Notebook ElM.
+57:5257 minutes, 52 secondsEntonces para hacer ello directamente vamos a indicarle lo siguiente a Google Antigravit. necesito que elabores un documento de requisitos de producto, un
+57:5957 minutes, 59 secondsPRD bastante completo que me permita iniciar el proceso de planificación de mi producto. Mi producto básicamente va de la siguiente forma. Estoy
+58:0758 minutes, 7 secondsautomatizando el proceso de generación de planes personalizados de alimentación. Esto en función a las distintas variables que he considerado
+58:1458 minutes, 14 secondsen mi estudio. Para ello tenemos que elaborar un pequeño formulario en donde yo precisamente pueda ingresar datos propios de la persona y en función a
+58:2258 minutes, 22 secondsestas variables, no necesariamente todas, únicamente las que apliquen, poder generar este documento del plan personalizado de alimentación. Ten en
+58:2958 minutes, 29 secondscuenta que el objetivo final es poder también exportar este documento en PDF, es decir, a partir de la información que suscribamos en dicho formulario, poder
+58:3758 minutes, 37 secondsdescargar ese plan personalizado. Esa es la idea. Así que comencemos a elaborar este plan de implementación y directamente tenemos que no olvidarnos
+58:4558 minutes, 45 secondsde cambiar, obviamente, lo que es la el modo de interacción con el agente.
+58:4958 minutes, 49 secondsTenemos que entrar en modo planning, ¿vale? Y le damos directamente a sent.
+58:5358 minutes, 53 secondsEntonces, lo que vamos a obtener a partir de esto es el plan para poder desarrollar esta aplicación. tener en cuenta que ahora mismo estamos iniciando este proceso de desarrollo. Pero, ¿qué
+59:0159 minutes, 1 secondpasa si nosotros ya estamos a un nivel en el cual tenemos dicho producto como tal? Okay, si tenemos este producto, podemos seguir investigando dentro de
+59:1059 minutes, 10 secondsNotebook LM acerca de funcionalidades que tengan productos similares al nuestro, de forma tal que también más adelante podamos explorar la idea de implementar dichas funcionalidades,
+59:1959 minutes, 19 secondsdichas nuevas características que le puedan sumar valor a los clientes que tengamos en nuestro producto. O bien, si es para uso propio, pues simplemente
+59:2659 minutes, 26 secondsinspirar nuevas ideas. Perfecto. Y ya ahora mismo acaba de finalizar el proceso de generación de este PRD. En este caso nos indica también aquí cuál
+59:3359 minutes, 33 secondses la ruta en la cual lo he guardado, ¿vale? Podemos ver que ha definido básicamente todo el plan de implementación de este producto, ¿vale?
+59:4159 minutes, 41 secondsY cuando pasamos a revisar este prd, este documento de requisitos del producto, podemos ver que en realidad es un plan bastante especializado en cuanto a la aplicación que hemos buscado
+59:4859 minutes, 48 secondsconstruir. ¿Por qué? Porque nos damos cuenta de lo siguiente. Tenemos acá información, vamos a ver más abajo, referente a cada uno de los datos que tiene que tener en cuenta esta
+59:5659 minutes, 56 secondscalculadora. básicamente, y es esta aplicación que nos va a permitir construir los planes personalizados, puesto que tiene aquí las distintas variables que va a usar esta aplicación
+1:00:041 hour, 4 secondsy no son cualquier variable, en realidad son variables que hemos extraído a partir de las investigaciones de resultado de notebook LM. ¿Por qué?
+1:00:121 hour, 12 secondsPorque podemos ver que hay distintas variables que no son únicamente genéricas, como por ejemplo las primeras que son bastante genéricas, ¿cierto?
+1:00:171 hour, 17 secondsedad, sexo biológico, peso actual, talla, nivel de actividad física, ¿no?
+1:00:211 hour, 21 secondsSino que también tenemos, por ejemplo, más variables mucho más especializadas como el objetivo metabólico, porcentaje de grasa y demás. ¿Por qué hemos recurrido a Notebook LM en este caso?
+1:00:301 hour, 30 secondsPorque se necesitaba precisamente este conocimiento exacto, especializado, experto y ahora mismo ya podemos evidentemente construir nuestra aplicación, que es exactamente lo que
+1:00:381 hour, 38 secondsvamos a pedirle a continuación a nuestro agente de Antigravity. Así que en primer lugar cambiamos el modo de interacción, quitamos el planning, nos quedamos en execute y le decimos lo siguiente.
+1:00:471 hour, 47 secondsNecesito que ahora sí inicies el desarrollo de esta aplicación y que una vez lo tengas listo, hagas el despliegue en mi local host. Perfecto. Le mandamos
+1:00:551 hour, 55 secondsun mensaje y esperamos unos segundos porque es bastante crítico el externalizar este tipo de procesos de investigación porque claramente nos
+1:01:031 hour, 1 minute, 3 secondspermite tener mucho más control sobre la información que ingresa a nuestro agente de Antigravity. directamente no está
+1:01:101 hour, 1 minute, 10 secondsocupando un proceso de research interno en la web, ¿no? Porque esto básicamente lo que nos traería serían resultados genéricos, resultados que no están en
+1:01:181 hour, 1 minute, 18 secondsfunción a lo que nosotros estamos buscando, que es una solución a medida.
+1:01:221 hour, 1 minute, 22 secondsGracias a esta integración entre Notebook Elm y Google Antiravity, podemos no solo controlar cada una de estas dos fases separadas, sino que
+1:01:301 hour, 1 minute, 30 secondstambién podemos mejorarla en cuanto a resultados y también en cuanto a recursos, porque claramente estamos invirtiendo casi que cero costo en la
+1:01:381 hour, 1 minute, 38 secondsparte de investigación que está siendo totalmente externalizada en los servidores de Google por parte de Notebook LM y también un tiempo porque Notebook LM como hemos visto, es capaz
+1:01:461 hour, 1 minute, 46 secondsde recopilar múltiples fuentes en cuestión de solo segundos y a cero costo. Entonces, es una herramienta y un sistema también junto con Anti Gravity que les recomendaría probar 100%.
+1:01:561 hour, 1 minute, 56 secondsPerfecto. Y podemos ver que ya ha terminado la tarea. En este caso ha generado múltiples archivos de código, en este caso en JavaScript, HTML y CSS.
+1:02:051 hour, 2 minutes, 5 secondsY de hecho también podemos ver aquí que nos ha desplegado la aplicación en local host para hacer una primera prueba.
+1:02:091 hour, 2 minutes, 9 secondsVamos a darle clic y podemos ver que precisamente tenemos para una primera versión un resultado bastante interesante y más que aceptable. Tenemos en primer lugar, por ejemplo, aquí
+1:02:171 hour, 2 minutes, 17 secondsdistintas fases como podemos ver, ¿cierto? datos, base, objetivos, salud y comidas. Básicamente, para cada una de estas fases tenemos que llenar cada uno de estos campos, que es lo que voy a hacer a continuación. Y evidentemente
+1:02:251 hour, 2 minutes, 25 secondsnos damos cuenta de que nosotros podemos ingresar cualquier dato claramente eh en función a las distintas variables que nos solicita el formulario. Por ejemplo, aquí a nivel de actividad física podemos
+1:02:341 hour, 2 minutes, 34 secondsseleccionar entre cada uno de estos. Por [carraspeo] ejemplo, vamos a poner acá muy activo, le damos a siguiente. Y aquí algo muy interesante, nos pide seleccionar el objetivo metabólico, ya sea pérdida de grasa, mantenimiento,
+1:02:411 hour, 2 minutes, 41 secondscada una de estas, por ejemplo, vamos a darle a ganancia muscular, grasa corporal estimada, por ejemplo, vamos a colocarle en este caso, eh, 18.
+1:02:491 hour, 2 minutes, 49 secondspeso objetivo, digamos que sea para eh 90 y tiempo para alcanzar el objetivo. En este caso, por ejemplo, 6 meses.
+1:02:571 hour, 2 minutes, 57 secondsBásicamente una pequeña simulación. Le damos a siguiente. Y de hecho aquí hay algo muy interesante, ¿no? Porque es precisamente aquí donde se ve el resultado de las fuentes que habíamos importado en Notebook LM, que es
+1:03:051 hour, 3 minutes, 5 secondsprecisamente las variables un poco más rebuscadas, mucho más especializadas como estas. Condiciones de salud, alguna de estas o ninguna, voy a colocar aquí ninguna, por ejemplo, alergias o
+1:03:141 hour, 3 minutes, 14 secondsintolerancias, lactosa, por ejemplo, estado fisiológico especial, en este caso ninguna. Eh, preferencia alimentaria, eh omnímnívoro, básicamente. Presupesto semanal también.
+1:03:221 hour, 3 minutes, 22 secondsSiguiente. Y finalmente, la distribución de comidas. Por ejemplo, si tienes cuatro comidas, cinco, alimentos que no consumes, ninguno. Meta de fibra diaria, vamos a dejarlo ahí. Le doy clic a
+1:03:301 hour, 3 minutes, 30 secondsgenerar mi plan. Y lo que deberíamos ver aquí, además de ver el resumen, es también, evidentemente el descargable, que vamos a ver a continuación, que debería estar por acá. Le vamos a
+1:03:371 hour, 3 minutes, 37 secondsdescargar PDF y nos damos cuenta que directamente se nos abre este documento PDF personalizado 100% para nuestro paciente, en este caso Luis García.
+1:03:471 hour, 3 minutes, 47 secondsTodos su datos se ven aquí, al igual que también el perfil nutricional calculado para él. En este caso, evidentemente, tendríamos que saber claramente qué significa cada una de estas siglas, pero
+1:03:561 hour, 3 minutes, 56 secondsesto en realidad es totalmente personalizable. Podríamos incluso hacerlo un poco más simple si queremos y únicamente incluir aquellas variables en las que nosotros podamos estar
+1:04:031 hour, 4 minutes, 3 secondsinterviniendo a esta persona. Y está bastante interesante y bastante completo porque si nos damos cuenta, incluso también contiene aquí exactamente los
+1:04:111 hour, 4 minutes, 11 secondsplanes de alimentación distribuidos a lo largo de cada día de la semana, ¿vale? y en cada comida también, porque en este caso habíamos seleccionado las cinco comidas, es por esa razón que nos había
+1:04:191 hour, 4 minutes, 19 secondsdado esta recomendación. ¿Vale? Ahora bien, esto también, por ejemplo, se replica para el martes, miércoles, jueves, viernes eh sábado y domingo. Y
+1:04:281 hour, 4 minutes, 28 secondsfinalmente, aquí algunas recomendaciones personalizadas. Obviamente, ya que esa es una primera versión, podemos ver que algunas inconsistencias, al menos en la parte de eh en los textos, están muy separadas entre las letras. Claramente
+1:04:371 hour, 4 minutes, 37 secondseso podemos mejorarlo. Y también hay un punto muy importante. Esto no únicamente aplica a este caso de uso. De hecho, podemos extrapolar esta misma idea para cualquier otra idea que nosotros
+1:04:451 hour, 4 minutes, 45 secondstengamos en mente. Entonces, ya llegados a este punto, hemos culminado por completo cada uno de nuestros casos de uso en donde hemos no solo aprendido a
+1:04:521 hour, 4 minutes, 52 secondsusar, sino también a masterizar esta integración de Notebook LM y Google Antigravity, de forma tal que le saquemos absolutamente el máximo
+Chapter 13: Conclusiones
+1:05:001 hour, 5 minutesprovecho. Y para eso tengo tres conclusiones muy importantes que me gustaría compartir con ustedes. En primer lugar es que Notebook LM, como hemos podido ser testigos, es una
+1:05:081 hour, 5 minutes, 8 secondsherramienta excepcionalmente confiable para procesos de investigación. ¿Por qué? Porque únicamente basas su conocimiento en las fuentes que tú le
+1:05:151 hour, 5 minutes, 15 secondsentregues, ya sea en el conocimiento de información de tu empresa, productos, servicios, algún tema que estés buscando estudiar, investigar para el trabajo, etcétera. Y no se inventa datos, es
+1:05:241 hour, 5 minutes, 24 secondsdecir, no hay alucinaciones, como por ejemplo ocurre en otros modelos de lenguaje. En segundo lugar, podemos potenciar esta herramienta que trabaja
+1:05:321 hour, 5 minutes, 32 secondspor sí sola con la integración con Google Antigravity, tal y como lo hemos hecho en estos últimos cinco casos de uso, en donde no solamente hemos consultado nuestras fuentes, sino que
+1:05:391 hour, 5 minutes, 39 secondshemos sido un paso más allá. Hemos creado distintas aplicaciones web, incluso también hemos hasta automatizado un proceso de generación de documentos o
+1:05:471 hour, 5 minutes, 47 secondsreportes en PDFs, ya sea para un cliente o ya sea para nosotros mismos. es una herramienta que separa el pensar, en este caso por la parte de la investigación del hacer, que viene por
+1:05:561 hour, 5 minutes, 56 secondsla parte antigravity de manera sumamente inteligente y también que nos permite ahorrar un recurso muy importante cuando se trata especialmente de alguna herramienta de inteligencia artificial,
+1:06:051 hour, 6 minutes, 5 secondsque en este caso es el costo. En este caso, Notebook LM actualmente, a la fecha de hoy, es totalmente gratis en cuanto a las funcionalidades que hemos revisado hoy y también con esta
+1:06:131 hour, 6 minutes, 13 secondsintegración. Así que es momento de sacarle el máximo provecho. Y también por último quería compartir un pensamiento muy reciente que consiste básicamente en que la limitación
+1:06:221 hour, 6 minutes, 22 secondsactualmente no la tenemos en la tecnología, no está en las herramientas que usamos porque hoy en día existe una herramienta para cada cosa que nosotros
+1:06:291 hour, 6 minutes, 29 secondsestemos intentando hacer. Realmente el problema está en saber cuándo usar cada una de estas herramientas y de qué forma. Por ejemplo, en este caso hemos aprendido a usar Notebook LM, pero
+1:06:371 hour, 6 minutes, 37 secondsclaramente hemos aprendido a usarla de manera mucho más poderosa con Google Antiravity, que nos ha permitido desbloquear una gama entera de soluciones adicionales y también definir
+1:06:471 hour, 6 minutes, 47 secondsque el límite es más que nada nuestra imaginación, porque claramente nosotros tenemos que tener el trabajo de saber exactamente qué queremos automatizar, qué queremos optimizar en nuestro día a
+1:06:551 hour, 6 minutes, 55 secondsdía y básicamente esa es la idea principal que quisiera que se lleven de este video. Habiendo dicho eso, me despido y gracias por acompañarme en este video. Espero que hayas encontrado
+1:07:041 hour, 7 minutes, 4 secondsmucho valor en el mismo. Voy a seguir publicando videos relacionados a desarrollo con inteligencia artificial y estoy seguro que si eres nuevo en este
+1:07:111 hour, 7 minutes, 11 secondstema te van a interesar muchísimo y si es que no lo eres y ya estás en un nivel avanzado también muy probablemente puedas aprender algo nuevo en cada uno
+1:07:201 hour, 7 minutes, 20 secondsde estos. Así que si te interesa esto, no te olvides de darle al like si te gustó el video y también suscribirte para el próximo contenido que se viene, que se viene muy bueno. Acá te estoy
+1:07:271 hour, 7 minutes, 27 secondsdejando un par de videos que te pueden interesar. Uno, si quieres aprender a construir tu primer Full Stack app usando herramientas de desarrollo con IA
+1:07:351 hour, 7 minutes, 35 secondsy también una automatización para la creación de imágenes con Nano Banana 2, uno de los modelos de generación de imágenes más potentes ahora mismo. Eso
+1:07:421 hour, 7 minutes, 42 secondsha sido todo por hoy. Aprende y domina la inteligencia artificial mientras sea una ventaja y no un requisito.
+
+--
+
+Descripcion de video en YouTube:
+
+⏱️ Índice de Contenido (Timestamps)
+
+00:00:00 - Introducción: NotebookLM + Antigravity
+00:01:53 - ¿Qué es NotebookLM?
+00:05:37 - Recorrido por la Interfaz de NotebookLM
+00:18:15 - NotebookLM + Antigravity
+00:21:05 - Repositorio GitHub (notebook-lm-python)
+00:22:31 - Prompt de Instalación (4 Fases)
+00:23:12 - Instalación en Vivo dentro de Antigravity
+00:27:42 - Caso de Uso #1 — Research Automatizado
+00:36:55 - Caso de Uso #2 — Máquina de Contenido
+00:43:23 - Caso de Uso #3 — Landing Page Custom
+00:49:09 - Caso de Uso #4 — Space Shooter 2D
+00:54:57 - Caso de Uso #5 — App de Planes de Alimentación
+01:04:55 - Conclusiones

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <title>Space Shooter MVP</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #000; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; font-family: monospace; }
+    #ui { color: #aaa; font-size: 12px; margin-bottom: 8px; letter-spacing: 2px; }
+    canvas { display: block; border: 1px solid #222; }
+  </style>
+</head>
+<body>
+
+<div id="ui">FLECHAS — mover &nbsp;|&nbsp; ESPACIO — disparar &nbsp;|&nbsp; R — reiniciar</div>
+<canvas id="game" width="480" height="600"></canvas>
+
+<script>
+const canvas = document.getElementById('game');
+const ctx    = canvas.getContext('2d');
+
+// ── Estado ──────────────────────────────────────────────
+let state   = 'PLAYING'; // PLAYING | WIN | GAME_OVER
+let score   = 0;
+let stars   = [];
+let bullets = [];
+let enemies = [];
+let keys    = {};
+
+// ── Estrellas ────────────────────────────────────────────
+function initStars() {
+  stars = [];
+  for (let i = 0; i < 80; i++) {
+    stars.push({
+      x: Math.random() * canvas.width,
+      y: Math.random() * canvas.height,
+      r: Math.random() * 1.5 + 0.3,
+      s: Math.random() * 0.4 + 0.1
+    });
+  }
+}
+
+// ── Jugador ──────────────────────────────────────────────
+const player = {
+  x: canvas.width / 2,
+  y: canvas.height - 70,
+  w: 36, h: 36,
+  speed: 4,
+  cooldown: 0,
+
+  draw() {
+    ctx.save();
+    ctx.translate(Math.floor(this.x), Math.floor(this.y));
+    // Cuerpo
+    ctx.beginPath();
+    ctx.moveTo(0, -this.h / 2);
+    ctx.lineTo(-this.w / 2, this.h / 2);
+    ctx.lineTo(this.w / 2, this.h / 2);
+    ctx.closePath();
+    ctx.fillStyle = '#4af';
+    ctx.fill();
+    // Cabina
+    ctx.beginPath();
+    ctx.arc(0, 0, 6, 0, Math.PI * 2);
+    ctx.fillStyle = '#aef';
+    ctx.fill();
+    ctx.restore();
+  },
+
+  update() {
+    if (keys['ArrowLeft']  && this.x - this.w / 2 > 0)              this.x -= this.speed;
+    if (keys['ArrowRight'] && this.x + this.w / 2 < canvas.width)   this.x += this.speed;
+    if (keys['ArrowUp']    && this.y - this.h / 2 > 0)              this.y -= this.speed;
+    if (keys['ArrowDown']  && this.y + this.h / 2 < canvas.height)  this.y += this.speed;
+
+    if (this.cooldown > 0) this.cooldown--;
+    if (keys[' '] && this.cooldown === 0) {
+      bullets.push({ x: this.x, y: this.y - this.h / 2 - 4, w: 4, h: 12, speed: 8 });
+      this.cooldown = 14;
+    }
+  },
+
+  bbox() { return { x: this.x - this.w/2, y: this.y - this.h/2, w: this.w, h: this.h }; }
+};
+
+// ── Enemigos ─────────────────────────────────────────────
+function initEnemies() {
+  enemies = [];
+  const cols = 3, spacing = 120, startX = canvas.width / 2 - spacing;
+  for (let i = 0; i < cols; i++) {
+    enemies.push({
+      x: startX + i * spacing,
+      y: 80,
+      w: 44, h: 28,
+      dx: 0.8,
+      alive: true,
+
+      draw() {
+        if (!this.alive) return;
+        ctx.save();
+        ctx.translate(Math.floor(this.x), Math.floor(this.y));
+        // Cuerpo
+        ctx.fillStyle = '#e33';
+        ctx.fillRect(-this.w/2, -this.h/2, this.w, this.h);
+        // "Alas"
+        ctx.fillStyle = '#f55';
+        ctx.fillRect(-this.w/2 - 8, -4, 8, 16);
+        ctx.fillRect(this.w/2, -4, 8, 16);
+        // Ojo
+        ctx.beginPath();
+        ctx.arc(0, 0, 5, 0, Math.PI * 2);
+        ctx.fillStyle = '#ff0';
+        ctx.fill();
+        ctx.restore();
+      },
+
+      update() {
+        if (!this.alive) return;
+        this.x += this.dx;
+        if (this.x + this.w/2 >= canvas.width || this.x - this.w/2 <= 0) {
+          this.dx *= -1;
+          this.y  += 18;
+        }
+        // Llegan al jugador → game over
+        if (this.y + this.h/2 >= player.y - player.h/2) state = 'GAME_OVER';
+      },
+
+      bbox() { return { x: this.x - this.w/2, y: this.y - this.h/2, w: this.w, h: this.h }; }
+    });
+  }
+}
+
+// ── AABB ─────────────────────────────────────────────────
+function aabb(a, b) {
+  return a.x < b.x + b.w && a.x + a.w > b.x &&
+         a.y < b.y + b.h && a.y + a.h > b.y;
+}
+
+// ── Input ─────────────────────────────────────────────────
+window.addEventListener('keydown', e => {
+  keys[e.key] = true;
+  if (e.key === 'r' || e.key === 'R') restart();
+  if (e.key === ' ') e.preventDefault();
+});
+window.addEventListener('keyup', e => { keys[e.key] = false; });
+
+// ── Restart ───────────────────────────────────────────────
+function restart() {
+  state   = 'PLAYING';
+  score   = 0;
+  bullets = [];
+  player.x = canvas.width / 2;
+  player.y = canvas.height - 70;
+  player.cooldown = 0;
+  initStars();
+  initEnemies();
+}
+
+// ── Draw helpers ──────────────────────────────────────────
+function drawStars() {
+  stars.forEach(s => {
+    s.y += s.s;
+    if (s.y > canvas.height) { s.y = 0; s.x = Math.random() * canvas.width; }
+    ctx.beginPath();
+    ctx.arc(Math.floor(s.x), Math.floor(s.y), s.r, 0, Math.PI * 2);
+    ctx.fillStyle = '#fff';
+    ctx.fill();
+  });
+}
+
+function drawHUD() {
+  ctx.fillStyle = '#4af';
+  ctx.font = 'bold 14px monospace';
+  ctx.fillText('SCORE: ' + score, 12, 24);
+  const alive = enemies.filter(e => e.alive).length;
+  ctx.fillStyle = '#e33';
+  ctx.fillText('ENEMIGOS: ' + alive, canvas.width - 118, 24);
+}
+
+function drawOverlay(title, sub, color) {
+  ctx.fillStyle = 'rgba(0,0,0,0.72)';
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+  ctx.textAlign = 'center';
+  ctx.fillStyle = color;
+  ctx.font = 'bold 42px monospace';
+  ctx.fillText(title, canvas.width/2, canvas.height/2 - 24);
+  ctx.fillStyle = '#888';
+  ctx.font = '14px monospace';
+  ctx.fillText(sub, canvas.width/2, canvas.height/2 + 18);
+  ctx.fillText('SCORE FINAL: ' + score, canvas.width/2, canvas.height/2 + 44);
+  ctx.textAlign = 'left';
+}
+
+// ── Loop principal ────────────────────────────────────────
+function loop() {
+  ctx.fillStyle = '#000';
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+  drawStars();
+
+  if (state === 'PLAYING') {
+    player.update();
+    player.draw();
+
+    // Balas
+    bullets = bullets.filter(b => b.y + b.h > 0);
+    bullets.forEach(b => {
+      b.y -= b.speed;
+      ctx.fillStyle = '#ff0';
+      ctx.fillRect(Math.floor(b.x - b.w/2), Math.floor(b.y), b.w, b.h);
+
+      enemies.forEach(e => {
+        if (e.alive && aabb({ x: b.x - b.w/2, y: b.y, w: b.w, h: b.h }, e.bbox())) {
+          e.alive = false;
+          score += 10;
+          b.y = -999; // marcar para eliminar
+        }
+      });
+    });
+
+    // Enemigos
+    enemies.forEach(e => { e.update(); e.draw(); });
+
+    // Colisión nave-enemigo
+    enemies.forEach(e => {
+      if (e.alive && aabb(player.bbox(), e.bbox())) state = 'GAME_OVER';
+    });
+
+    // Victoria
+    if (enemies.every(e => !e.alive)) state = 'WIN';
+
+    drawHUD();
+  }
+
+  if (state === 'WIN')       drawOverlay('YOU WIN!',   'Presiona R para jugar de nuevo', '#4f8');
+  if (state === 'GAME_OVER') drawOverlay('GAME OVER',  'Presiona R para reiniciar',       '#f44');
+
+  requestAnimationFrame(loop);
+}
+
+// ── Init ──────────────────────────────────────────────────
+restart();
+loop();
+</script>
+</body>
+</html>
